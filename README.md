@@ -115,7 +115,6 @@ A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly
 | [Seongnam Road Network Analysis](https://github.com/yubee925/seongnam-road-network) | Shortest paths, 5/10/15-minute isochrones, and betweenness centrality on OpenStreetMap. Seongnam-daero is the key corridor. |
 | [Sobel Edge Detection Web Service](https://github.com/yubee925/edge_detection) | A Flask web service with a Sobel filter implemented from scratch in NumPy. |
 | [Capital Region Population Change](https://github.com/yubee925/pop-data-analysis) | An animated map of population change by city and district, 2008–2023. |
-| [Urban Planning Portfolio](https://github.com/yubee925/urban-planning-portfolio) | Non-coding coursework: reports and presentations on 15-minute cities, social mix, new-town settlement and park access. |
 
 <p>
 <img src="https://raw.githubusercontent.com/yubee925/seoul-taxi-pattern-analysis/main/image/peak_net_flow.png" width="49%">
@@ -124,6 +123,30 @@ A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly
 </p>
 
 </details>
+
+<details>
+<summary><b>Reports & presentations (non-coding coursework)</b></summary>
+
+<br>
+
+| Semester · Course | Project |
+|---|---|
+| 2026-2 캡스톤디자인1 | [원주 혁신도시 vs 기업도시 정착 수준 비교](https://github.com/yubee925/wonju-settlement-study) |
+| 2026-2 도시빅데이터분석 | [용산구 행정동별 공원 접근성 진단](https://github.com/yubee925/yongsan-park-access) |
+| 2026-2 창업프로젝트 | [성북구 1인 가구 분리배출 키트](https://github.com/yubee925/recycling-kit-startup) |
+| 2026-2 생각공학 | [주택 NPV 최적화 · 하모니서치 공공임대 입지](https://github.com/yubee925/harmony-search-housing) |
+| 2026-1 도시주택론 | [주거 격차 연구계획서](https://github.com/yubee925/housing-research-plan) · [에세이 2편](https://github.com/yubee925/housing-essays) |
+| 2025-2 스마트신도시개발론 | [소셜믹스 전략 방안](https://github.com/yubee925/social-mix-strategy) · [별내신도시 답사계획](https://github.com/yubee925/byeollae-field-trip) |
+| 2025-2 도시재생론 | [도시재생 사례 에세이 3편](https://github.com/yubee925/urban-regeneration-essays) |
+| 2025-2 교통계획론 | [안전속도 5030 발표](https://github.com/yubee925/speed-limit-5030) |
+| 2025-2 스마트교통물류 | [교내 셔틀 '무당이' 혼잡도](https://github.com/yubee925/muddangi-shuttle) |
+| 2025-1 도시 및 교통지리학 | [서울 N분 도시 현황 분석](https://github.com/yubee925/seoul-15min-city) |
+| 2025-1 기후변화와 지속가능성 | [핸드드라이어 vs 페이퍼타월 LCA](https://github.com/yubee925/lca-hand-drying) |
+| 2025-1 스마트빌딩 | [강의실 조도 자동조절 시스템](https://github.com/yubee925/smart-building-lighting) |
+| 2025-1 스마트시티의 이론과 실제 | [토지거래허가제 정리](https://github.com/yubee925/land-transaction-permit) |
+
+</details>
+
 
 ## Areas of Interest
 
