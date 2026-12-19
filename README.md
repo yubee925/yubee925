@@ -2,7 +2,7 @@
 
 **City and Transport | Reading land use and movement on the same map**
 
-I don't treat planning and transportation as two separate subjects. Where homes, parks and offices go decides how people move, and a single bus route or station changes where people choose to live. I study the two together, with data, maps and simulations.
+I see planning and transportation as one subject. Where homes, parks and offices go decides how people move, and a single bus route or station changes where people choose to live. I study the two together, with data, maps and simulations.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=pandas&logoColor=white)
