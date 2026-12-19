@@ -1,8 +1,8 @@
 # Hi, I'm Yu Byunguk (유병욱)
 
-**Urban Planning × Mobility Data | Turning everyday problems into maps, models and services**
+**Urban Planning × Transportation | Reading land use and movement on the same map**
 
-I study how cities work for the people who live in them — how they move, where they can reach, and who gets left out — and I try to carry every question all the way from data to something people can see and use.
+I don't treat planning and transportation as two separate subjects. Where homes, parks and offices go decides how people move, and a single bus route or station changes where people choose to live. I study the two together, with data, maps and simulations.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=pandas&logoColor=white)
@@ -15,13 +15,14 @@ I study how cities work for the people who live in them — how they move, where
 
 ## About Me
 
-**Where I study.** I'm an undergraduate in **Smart City & Urban Planning at Gachon University** (2025–). The program sits between urban planning and data, and that is exactly where I like to be: I look at the physical city first — the road width, the intersection, the walking distance — and then ask the question that matters most to me: *does the city actually work for the people who live in it?*
+**Where I study.** I'm an undergraduate in **Smart City & Urban Planning at Gachon University** (2025–). The program puts urban planning and data in the same classroom, which suits the way I think: every project I do asks two questions at once — *what is in this place?* and *can people actually get there?*
 
-**What I look at.** My work sits where three things meet:
+**What I look at.** I keep overlaying two maps: one of land use (what is where) and one of movement (how people and vehicles travel). Most urban problems show up where the two don't line up.
 
-- **Mobility** — taxi demand and dispatch on a real road network, Seoul's origin–destination flows, road speed prediction, e-scooter (PM) accident hot spots, a congested intersection simulated in VISSIM, and even my own campus shuttle.
-- **Urban planning** — 15-minute-city accessibility in Seoul, park access before and after Yongsan Children's Garden opened, whether people really *settle* in Korea's innovation and enterprise cities, social mix in public housing, urban regeneration and new-town delays.
-- **Data & AI** — spatial analysis (GeoPandas, OSMnx, H3, QGIS), machine learning (LightGBM, an MLP that forecasts hourly power-meter data), optimization (OR-Tools, harmony search), and AI-assisted tools built with Claude.
+- **New towns: housing ran ahead of transport.** In my Capstone Design 1 study of Wonju's innovation and enterprise cities, I didn't judge "settlement" by population alone. For each apartment complex I measured travel time to the KTX station, city hall and general hospital, and counted bus routes. People moved to newly supplied outskirts rather than the better-connected old town, and services didn't keep up with the population. My essay on Korea's 3rd-generation new towns traces the same pattern: apartments arrived before rail, so residents fell back on express buses.
+- **Neighbourhoods: access is measured on the network, not as the crow flies.** My Seoul 15-minute-city analysis re-measured parks, libraries and sports facilities on the real walking network. The Yongsan Children's Garden study showed that the walk to a gate in the wall matters more than the park's size.
+- **Movement data: demand reveals land use.** Simulating taxi dispatch on Seongnam's road network, mapping Seoul taxi pick-ups and drop-offs, and drawing origin–destination flows between districts all expose where homes, offices and terminals are. My speed limit 5030 presentation argued that speed should follow the character of a place — downtown, suburban edge or school zone.
+- **Data & AI**
 
 **How I work.**
 
@@ -30,20 +31,21 @@ I study how cities work for the people who live in them — how they move, where
 - **I say what the numbers can't tell you.** I validate on time-based splits, write down when a field survey was replaced by Street View, and separate my own design review from real user testing. A clear limit is more useful than an inflated result.
 - **I like systems that keep running.** I set up an AI pipeline that collects the news every morning, extracts keywords with Korean NLP and files a note into my Obsidian knowledge base — a small daily habit of staying curious.
 
-**Where I'm heading.** I want to work on planning and mobility problems where **data meets the street**: deciding where the next bus, park or public housing should go, and checking afterwards whether it really helped the people it was meant for.
+**Where I'm heading.** I want to work where **land-use planning and transport planning are decided together**: placing the next housing complex, park or bus route as one plan, and checking afterwards whether people can really reach what they need.
 
 <details>
 <summary>🇰🇷 한글 소개 보기</summary>
 
 <br>
 
-**공부하는 곳.** 저는 **가천대학교 스마트시티학과·도시계획학 전공**(2025–)에서 공부하고 있어요. 도시계획과 데이터가 만나는 전공인데, 저도 딱 그 사이가 좋아요. 정책을 말하기 전에 도로 폭, 교차로, 걸어가는 거리 같은 물리적인 도시를 먼저 보고, 그다음 제게 가장 중요한 질문을 해요. "이 도시는 정말 사는 사람에게 맞게 작동하는가?"
+**공부하는 곳.** 저는 **가천대학교 스마트시티학과·도시계획학 전공**(2025–)에서 공부하고 있어요. 도시계획과 데이터를 함께 배우는 전공인데, 제 생각하는 방식과 잘 맞아요. 저는 과제를 할 때마다 두 질문을 같이 던져요. "이 동네에는 무엇이 있는가?" 그리고 "사람들은 그곳까지 실제로 갈 수 있는가?"
 
-**관심 분야.** 제 작업은 세 가지가 만나는 곳에 있어요.
+**관심 분야.** 저는 늘 두 개의 지도를 겹쳐 봐요. 무엇이 어디에 있는지 보여 주는 토지이용 지도와, 사람과 차가 어떻게 움직이는지 보여 주는 이동 지도예요. 두 지도가 어긋나는 곳에서 대부분의 도시 문제가 생긴다고 생각해요.
 
-- **교통·모빌리티**: 실제 도로망 위의 택시 수요와 배차, 서울 생활이동(OD), 통행속도 예측, PM 사고 다발 지역, VISSIM으로 본 정체 교차로, 그리고 매일 타는 교내 셔틀까지
-- **도시계획**: 서울 N분 도시 접근성, 용산어린이정원 개방 전후 공원 접근성, 혁신도시·기업도시에 사람들이 정말 *정착*하는지, 공공임대 소셜믹스, 도시재생, 신도시 공급 지연
-- **데이터·AI**: 공간분석(GeoPandas, OSMnx, H3, QGIS), 머신러닝(LightGBM, 전력 계량값 예측 MLP), 최적화(OR-Tools, 하모니서치), Claude로 만든 AI 도구
+- **신도시: 주택이 교통보다 먼저 왔어요.** 캡스톤디자인1에서 원주 혁신도시·기업도시를 비교할 때, 정착을 인구로만 보지 않고 단지마다 KTX역·시청·종합병원까지 걸리는 시간과 버스 노선 수를 함께 계산했어요. 사람들은 교통이 좋은 기존 시가지보다 새 아파트가 공급된 외곽으로 옮겨 갔고, 정주여건은 인구를 따라가지 못했어요. 3기 신도시 에세이에서도 철도보다 아파트가 먼저 들어서며 광역버스에 기대게 되는 구조를 짚었어요.
+- **생활권: 접근성은 직선이 아니라 길 위에서 재요.** 서울 N분 도시 분석에서는 공원·도서관·체육시설을 실제 보행 네트워크 위에서 다시 쟀고, 용산어린이정원 분석에서는 공원 면적보다 담장 사이 출입구까지 걷는 거리가 접근성을 좌우한다는 점을 보였어요.
+- **이동 데이터: 수요를 보면 토지이용이 보여요.** 성남시 도로망 위 택시 배차 시뮬레이션, 서울 택시 승하차 패턴, 행정동 간 OD 흐름을 지도로 그리면 주거지·업무지·터미널이 그대로 드러나요. 안전속도 5030 발표에서는 도심·외곽·어린이보호구역처럼 공간의 성격에 맞게 속도를 운영해야 한다고 다뤘어요.
+- **데이터·AI**
 
 **일하는 방식.**
 
@@ -52,7 +54,7 @@ I study how cities work for the people who live in them — how they move, where
 - **숫자가 말하지 못하는 것도 적어요.** 시간 순서로 검증하고, 현장 답사를 로드뷰로 대신했다면 그렇다고 쓰고, 제 설계 검토와 실제 사용자 검증을 구분해요. 부풀린 결과보다 분명한 한계가 더 쓸모 있다고 생각해요.
 - **계속 돌아가는 시스템을 좋아해요.** 매일 아침 뉴스를 모아 한국어 형태소 분석으로 키워드를 뽑고 옵시디언에 노트로 쌓는 AI 파이프라인을 만들어, 매일 조금씩 상식을 쌓고 있어요.
 
-**앞으로.** **데이터와 현장이 만나는** 도시계획·교통 문제를 다루고 싶어요. 다음 버스 노선, 공원, 공공임대가 어디에 들어가야 하는지 정하고, 그 뒤에 정말 필요한 사람에게 도움이 됐는지까지 확인하는 일이에요.
+**앞으로.** **토지이용 계획과 교통 계획을 함께 정하는** 일을 하고 싶어요. 다음 주거단지, 공원, 버스 노선을 하나의 계획으로 놓고, 그 뒤에 사람들이 필요한 곳까지 정말 갈 수 있게 됐는지까지 확인하는 일이에요.
 
 </details>
 
