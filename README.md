@@ -115,7 +115,7 @@ A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly
 | [Seongnam Road Network Analysis](https://github.com/yubee925/seongnam-road-network) | Shortest paths, 5/10/15-minute isochrones, and betweenness centrality on OpenStreetMap. Seongnam-daero is the key corridor. |
 | [Sobel Edge Detection Web Service](https://github.com/yubee925/edge_detection) | A Flask web service with a Sobel filter implemented from scratch in NumPy. |
 | [Capital Region Population Change](https://github.com/yubee925/pop-data-analysis) | An animated map of population change by city and district, 2008–2023. |
-| [Daily Briefing](https://github.com/yubee925/daily-briefing) | AI collects the news every morning, extracts keywords with Korean NLP (Kiwi + TF-IDF), and commits an Obsidian note. |
+| Daily Briefing *(private)* | AI collects the news every morning, extracts keywords with Korean NLP (Kiwi + TF-IDF), and commits an Obsidian note. |
 
 <p>
 <img src="https://raw.githubusercontent.com/yubee925/seoul-taxi-pattern-analysis/main/image/peak_net_flow.png" width="49%">
@@ -159,11 +159,10 @@ I care about results that can be trusted: checking assumptions, validating on ti
 
 ## 📰 Today's Daily Briefing
 
-Every morning, an AI agent collects the news, extracts keywords with Korean NLP, and commits a note to [daily-briefing](https://github.com/yubee925/daily-briefing). This section updates automatically.
+Every morning, an AI agent collects the news, extracts keywords with Korean NLP, and commits a note to my private knowledge base. This section updates automatically.
 
 <!-- BRIEFING:START -->
 **2026-12-19** · Today's keywords: `AI` `휴전` `자율주행` `로보택시` `환율`
-→ [Read today's briefing](https://github.com/yubee925/daily-briefing/blob/main/Briefings/2026/2026-12-19.md)
 <!-- BRIEFING:END -->
 
 ---
