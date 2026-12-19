@@ -17,11 +17,8 @@ I don't treat planning and transportation as two separate subjects. Where homes,
 
 **Where I study.** I'm an undergraduate in **Smart City & Urban Planning at Gachon University** (2025–). The program puts urban planning and data in the same classroom, which suits the way I think: every project I do asks two questions at once — *what is in this place?* and *can people actually get there?*
 
-**What I look at.** I keep overlaying two maps: one of land use (what is where) and one of movement (how people and vehicles travel). Most urban problems show up where the two don't line up.
+**Transportation × Urban Planning.** I keep overlaying two maps: one of land use — what is where — and one of movement — how people and vehicles travel. To me they are one map seen from two sides, and most urban problems show up where the two stop lining up. In my Capstone Design 1 study of Wonju's innovation and enterprise cities, I didn't judge "settlement" by population alone; for each apartment complex I measured travel time to the KTX station, city hall and general hospital, and counted bus routes. People moved to newly supplied outskirts rather than the better-connected old town, and services never caught up — the same story my essay on Korea's 3rd-generation new towns tells, where apartments arrived before rail and residents fell back on express buses. At the neighbourhood scale I measure access on the real walking network rather than as the crow flies: re-mapping Seoul's 15-minute city, or showing that at Yongsan Children's Garden the walk to a gate in the wall matters more than the park's size. And when I start from movement data, the land use comes back into view — taxi dispatch simulated on Seongnam's roads, Seoul taxi pick-ups and drop-offs, and origin–destination flows between districts all trace where homes, offices and terminals sit, while my speed limit 5030 presentation argued that speed should follow the character of a place, from downtown to school zone.
 
-- **New towns: housing ran ahead of transport.** In my Capstone Design 1 study of Wonju's innovation and enterprise cities, I didn't judge "settlement" by population alone. For each apartment complex I measured travel time to the KTX station, city hall and general hospital, and counted bus routes. People moved to newly supplied outskirts rather than the better-connected old town, and services didn't keep up with the population. My essay on Korea's 3rd-generation new towns traces the same pattern: apartments arrived before rail, so residents fell back on express buses.
-- **Neighbourhoods: access is measured on the network, not as the crow flies.** My Seoul 15-minute-city analysis re-measured parks, libraries and sports facilities on the real walking network. The Yongsan Children's Garden study showed that the walk to a gate in the wall matters more than the park's size.
-- **Movement data: demand reveals land use.** Simulating taxi dispatch on Seongnam's road network, mapping Seoul taxi pick-ups and drop-offs, and drawing origin–destination flows between districts all expose where homes, offices and terminals are. My speed limit 5030 presentation argued that speed should follow the character of a place — downtown, suburban edge or school zone.
 - **Data & AI**
 
 **How I work.**
@@ -40,11 +37,8 @@ I don't treat planning and transportation as two separate subjects. Where homes,
 
 **공부하는 곳.** 저는 **가천대학교 스마트시티학과·도시계획학 전공**(2025–)에서 공부하고 있어요. 도시계획과 데이터를 함께 배우는 전공인데, 제 생각하는 방식과 잘 맞아요. 저는 과제를 할 때마다 두 질문을 같이 던져요. "이 동네에는 무엇이 있는가?" 그리고 "사람들은 그곳까지 실제로 갈 수 있는가?"
 
-**관심 분야.** 저는 늘 두 개의 지도를 겹쳐 봐요. 무엇이 어디에 있는지 보여 주는 토지이용 지도와, 사람과 차가 어떻게 움직이는지 보여 주는 이동 지도예요. 두 지도가 어긋나는 곳에서 대부분의 도시 문제가 생긴다고 생각해요.
+**교통 × 도시계획.** 저는 늘 두 개의 지도를 겹쳐 봐요. 무엇이 어디에 있는지 보여 주는 토지이용 지도와, 사람과 차가 어떻게 움직이는지 보여 주는 이동 지도예요. 제게 이 둘은 같은 도시를 양쪽에서 본 하나의 지도이고, 두 지도가 어긋나는 곳에서 대부분의 도시 문제가 생긴다고 생각해요. 캡스톤디자인1에서 원주 혁신도시·기업도시를 비교할 때도 정착을 인구로만 보지 않고, 단지마다 KTX역·시청·종합병원까지 걸리는 시간과 버스 노선 수를 함께 계산했어요. 사람들은 교통이 좋은 기존 시가지보다 새 아파트가 공급된 외곽으로 옮겨 갔고 정주여건은 끝내 따라오지 못했는데, 철도보다 아파트가 먼저 들어서 광역버스에 기대게 된 3기 신도시 이야기와 같은 구조였어요. 생활권 단위에서는 접근성을 직선거리가 아니라 실제 걷는 길 위에서 재요. 서울 N분 도시를 보행 네트워크로 다시 그렸고, 용산어린이정원에서는 공원 면적보다 담장 사이 출입구까지 걷는 거리가 더 중요하다는 걸 보였어요. 반대로 이동 데이터에서 출발해도 결국 땅의 쓰임이 보여요. 성남시 도로망 위 택시 배차, 서울 택시 승하차, 행정동 간 OD 흐름을 그리면 주거지·업무지·터미널이 그대로 드러나고, 안전속도 5030 발표에서는 도심부터 어린이보호구역까지 공간의 성격에 맞게 속도를 운영해야 한다고 다뤘어요.
 
-- **신도시: 주택이 교통보다 먼저 왔어요.** 캡스톤디자인1에서 원주 혁신도시·기업도시를 비교할 때, 정착을 인구로만 보지 않고 단지마다 KTX역·시청·종합병원까지 걸리는 시간과 버스 노선 수를 함께 계산했어요. 사람들은 교통이 좋은 기존 시가지보다 새 아파트가 공급된 외곽으로 옮겨 갔고, 정주여건은 인구를 따라가지 못했어요. 3기 신도시 에세이에서도 철도보다 아파트가 먼저 들어서며 광역버스에 기대게 되는 구조를 짚었어요.
-- **생활권: 접근성은 직선이 아니라 길 위에서 재요.** 서울 N분 도시 분석에서는 공원·도서관·체육시설을 실제 보행 네트워크 위에서 다시 쟀고, 용산어린이정원 분석에서는 공원 면적보다 담장 사이 출입구까지 걷는 거리가 접근성을 좌우한다는 점을 보였어요.
-- **이동 데이터: 수요를 보면 토지이용이 보여요.** 성남시 도로망 위 택시 배차 시뮬레이션, 서울 택시 승하차 패턴, 행정동 간 OD 흐름을 지도로 그리면 주거지·업무지·터미널이 그대로 드러나요. 안전속도 5030 발표에서는 도심·외곽·어린이보호구역처럼 공간의 성격에 맞게 속도를 운영해야 한다고 다뤘어요.
 - **데이터·AI**
 
 **일하는 방식.**
