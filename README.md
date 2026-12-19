@@ -116,7 +116,6 @@ A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly
 | [Sobel Edge Detection Web Service](https://github.com/yubee925/edge_detection) | A Flask web service with a Sobel filter implemented from scratch in NumPy. |
 | [Capital Region Population Change](https://github.com/yubee925/pop-data-analysis) | An animated map of population change by city and district, 2008–2023. |
 | [Urban Planning Portfolio](https://github.com/yubee925/urban-planning-portfolio) | Non-coding coursework: reports and presentations on 15-minute cities, social mix, new-town settlement and park access. |
-| Daily Briefing *(private)* | AI collects the news every morning, extracts keywords with Korean NLP (Kiwi + TF-IDF), and commits an Obsidian note. |
 
 <p>
 <img src="https://raw.githubusercontent.com/yubee925/seoul-taxi-pattern-analysis/main/image/peak_net_flow.png" width="49%">
