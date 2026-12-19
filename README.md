@@ -15,7 +15,7 @@ I analyze how people and vehicles move through cities, and turn the results into
 
 ## About Me
 
-I'm an undergraduate student at **Gachon University** studying how data can make urban mobility work better. In my coursework on **smart cities** and **smart transportation & logistics**, I have built a road-network-based taxi dispatch simulation, a machine-learning model for road speed prediction, and analyses of Seoul's origin–destination (OD) mobility data.
+I'm an undergraduate student in **Smart City & Urban Planning** at **Gachon University**, studying how data can make urban mobility work better. In my coursework on **smart cities** and **smart transportation & logistics**, I have built a road-network-based taxi dispatch simulation, a machine-learning model for road speed prediction, and analyses of Seoul's origin–destination (OD) mobility data.
 
 I like taking an analysis all the way to something usable. In my capstone team, we built an AI-assisted dashboard that detects early signs of gentrification at the 100 m grid level. Through Sungkyunkwan University's **HUSS community program**, I developed and deployed **Jipguhaejo**, a web service that calculates young people's *real* housing costs after policy subsidies.
 
@@ -24,7 +24,7 @@ I like taking an analysis all the way to something usable. In my capstone team, 
 
 <br>
 
-**가천대학교**에서 교통과 도시 데이터를 공부하고 있는 유병욱입니다. 사람과 차량이 도시에서 어떻게 움직이는지 분석하고, 그 결과를 지도와 시뮬레이션, 웹 서비스로 만드는 일에 관심이 있어요.
+**가천대학교 스마트시티학과·도시계획학 전공**에서 교통과 도시 데이터를 공부하고 있는 유병욱입니다. 사람과 차량이 도시에서 어떻게 움직이는지 분석하고, 그 결과를 지도와 시뮬레이션, 웹 서비스로 만드는 일에 관심이 있어요.
 
 '스마트시티의 이론과 실제'와 '스마트교통물류' 수업에서 도로망 기반 택시 배차 시뮬레이션, 머신러닝 통행속도 예측, 서울 생활이동(OD) 데이터 분석을 했어요. 캡스톤디자인에서는 팀원들과 함께 성동구 젠트리피케이션 전조를 100m 격자 단위로 탐지하고 AI가 원인을 설명해 주는 대시보드를 만들었어요. 성균관대학교 주관 인문사회융합인재양성단(HUSS) 커뮤니티 프로그램에서는 정책 지원금까지 반영한 청년 실질 주거비 진단 서비스 **집구해조**를 개발해 배포했어요.
 
@@ -115,6 +115,7 @@ A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly
 | [Seongnam Road Network Analysis](https://github.com/yubee925/seongnam-road-network) | Shortest paths, 5/10/15-minute isochrones, and betweenness centrality on OpenStreetMap. Seongnam-daero is the key corridor. |
 | [Sobel Edge Detection Web Service](https://github.com/yubee925/edge_detection) | A Flask web service with a Sobel filter implemented from scratch in NumPy. |
 | [Capital Region Population Change](https://github.com/yubee925/pop-data-analysis) | An animated map of population change by city and district, 2008–2023. |
+| [Urban Planning Portfolio](https://github.com/yubee925/urban-planning-portfolio) | Non-coding coursework: reports and presentations on 15-minute cities, social mix, new-town settlement and park access. |
 | Daily Briefing *(private)* | AI collects the news every morning, extracts keywords with Korean NLP (Kiwi + TF-IDF), and commits an Obsidian note. |
 
 <p>
