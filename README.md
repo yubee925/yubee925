@@ -172,20 +172,26 @@ A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly
 
 ## Areas of Interest
 
-- **Transport Networks & Simulation:** road-network routing, dispatch simulation, and fleet sizing that account for real operating constraints.
-- **Mobility Data & Spatiotemporal Analysis:** OD flows, taxi demand, and how movement patterns change by time and place.
-- **Spatial Visualization & Dashboards:** maps and dashboards that make analytical results easy to understand.
-- **Data-driven Web Services:** turning public data and analysis into deployed services people can use.
+I study urban planning and transportation together, so each interest below sits on both sides at once.
+
+- **Land use & travel demand:** how the mix of homes, offices and terminals shapes where trips start and end, read from OD flows and taxi pick-ups and drop-offs.
+- **Accessibility on the real network:** whether people can reach parks, hospitals, stations and daily services on actual walking and road networks, not straight-line distance.
+- **New towns & housing with transport:** whether new housing arrives with the bus and rail it needs, and what happens to settlement when it doesn't.
+- **Street design & operations:** speed limits, intersections and dispatch that fit the character of a place, tested with simulation.
+- **Maps, dashboards & services:** turning that analysis into maps, dashboards and deployed services that planners and residents can use.
 
 <details>
 <summary>🇰🇷 한글 소개 보기</summary>
 
 <br>
 
-- **교통 네트워크와 시뮬레이션:** 도로망 경로 분석, 배차 시뮬레이션, 실제 운영 조건을 반영한 적정 차량 대수 산정
-- **이동 데이터와 시공간 분석:** OD 흐름, 택시 수요, 시간과 장소에 따른 이동 패턴 변화
-- **공간 시각화와 대시보드:** 분석 결과를 한눈에 이해할 수 있는 지도와 대시보드
-- **데이터 기반 웹 서비스:** 공공데이터와 분석 결과를 실제로 쓸 수 있는 서비스로 배포
+도시계획과 교통을 같이 배우기 때문에, 아래 관심사는 모두 두 분야에 걸쳐 있어요.
+
+- **토지이용과 통행 수요:** 주거지·업무지·터미널의 배치가 통행이 어디서 시작하고 끝나는지를 어떻게 정하는지, OD 흐름과 택시 승하차로 읽어요.
+- **실제 네트워크 위의 접근성:** 공원, 병원, 역, 생활 서비스까지 직선거리가 아니라 실제 보행·도로망으로 갈 수 있는지 재요.
+- **교통과 함께 가는 신도시·주거:** 새 주택이 필요한 버스와 철도와 함께 들어오는지, 그렇지 않을 때 정착이 어떻게 되는지 봐요.
+- **가로 설계와 운영:** 속도 제한, 교차로, 배차를 공간의 성격에 맞게 정하고 시뮬레이션으로 확인해요.
+- **지도·대시보드·서비스:** 분석 결과를 계획가와 주민이 쓸 수 있는 지도, 대시보드, 배포된 서비스로 만들어요.
 
 </details>
 
