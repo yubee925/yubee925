@@ -158,14 +158,6 @@ A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly
 
 I care about results that can be trusted: checking assumptions, validating on time-based splits, and stating clearly what a map or number does and does not show.
 
-## 📰 Today's Daily Briefing
-
-Every morning, an AI agent collects the news, extracts keywords with Korean NLP, and commits a note to my private knowledge base. This section updates automatically.
-
-<!-- BRIEFING:START -->
-**2026-12-19** · Today's keywords: `AI` `휴전` `자율주행` `로보택시` `환율`
-<!-- BRIEFING:END -->
-
 ---
 
 [Explore my repositories](https://github.com/yubee925?tab=repositories)
