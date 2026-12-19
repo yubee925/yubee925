@@ -1,8 +1,8 @@
 # Hi, I'm Yu Byunguk (유병욱)
 
-**Mobility & Urban Data Analysis | Spatial Simulation | Data-driven Web Services**
+**Urban Planning × Mobility Data | From civil engineering to smart cities | Turning everyday problems into maps, models and services**
 
-I analyze how people and vehicles move through cities, and turn the results into maps, simulations, and web services people can actually use.
+I study how cities work for the people who live in them — how they move, where they can reach, and who gets left out — and I try to carry every question all the way from data to something people can see and use.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=pandas&logoColor=white)
@@ -15,18 +15,48 @@ I analyze how people and vehicles move through cities, and turn the results into
 
 ## About Me
 
-I'm an undergraduate student in **Smart City & Urban Planning** at **Gachon University**, studying how data can make urban mobility work better. In my coursework on **smart cities** and **smart transportation & logistics**, I have built a road-network-based taxi dispatch simulation, a machine-learning model for road speed prediction, and analyses of Seoul's origin–destination (OD) mobility data.
+**Where I come from.** I started in **civil engineering** at Induk University (2021–2023), learning how roads, bridges, slopes and foundations are designed, built and kept safe. That gave me a habit I still rely on: think about the physical city first — the road width, the intersection, the walking distance — before talking about policy. In 2025 I moved to **Gachon University's Smart City & Urban Planning** program to ask the next question: *once the city is built, does it actually work for people?*
 
-I like taking an analysis all the way to something usable. In my capstone team, we built an AI-assisted dashboard that detects early signs of gentrification at the 100 m grid level. Through Sungkyunkwan University's **HUSS community program**, I developed and deployed **Jipguhaejo**, a web service that calculates young people's *real* housing costs after policy subsidies.
+**What I look at.** My work sits where three things meet:
+
+- **Mobility** — taxi demand and dispatch on a real road network, Seoul's origin–destination flows, road speed prediction, accident hot spots for older pedestrians and e-scooters, a congested intersection simulated in VISSIM, and even my own campus shuttle.
+- **Urban planning** — 15-minute-city accessibility in Seoul, park access before and after Yongsan Children's Garden opened, whether people really *settle* in Korea's innovation and enterprise cities, social mix in public housing, urban regeneration and new-town delays.
+- **Data & AI** — spatial analysis (GeoPandas, OSMnx, H3, QGIS), machine learning (LightGBM, an MLP that forecasts hourly power-meter data), optimization (OR-Tools, harmony search), and AI-assisted tools built with Claude.
+
+**A thread that keeps showing up.** Looking back, many of my projects end up asking about the same people: **older adults and others with the shortest reach**. In the 15-minute-city study, seniors and infants had the weakest access. In the bike-share and park studies, I measured what changed for older residents. My accident project focused on elderly pedestrians, and one of my essays was about dying alone in a super-aged society. I care less about averages and more about who falls below them.
+
+**How I work.**
+
+- **I start from things I can see.** The campus shuttle line I stand in, the speed limit I drive under, the intersection near a busy academy street, the new town next door — most of my questions began as everyday inconveniences.
+- **I take it all the way.** An analysis becomes a map, a simulation, a dashboard or a deployed service. With my capstone team I built an AI-assisted dashboard that flags early signs of gentrification at a 100 m grid; through Sungkyunkwan University's **HUSS community program** I built and deployed **Jipguhaejo**, which shows young people their *real* housing cost after subsidies.
+- **I say what the numbers can't tell you.** I validate on time-based splits, write down when a field survey was replaced by Street View, and separate my own design review from real user testing. A clear limit is more useful than an inflated result.
+- **I like systems that keep running.** I set up an AI pipeline that collects the news every morning, extracts keywords with Korean NLP and files a note into my Obsidian knowledge base — a small daily habit of staying curious.
+
+**Where I'm heading.** I want to work on planning and mobility problems where **data meets the street**: deciding where the next bus, park or public housing should go, and checking afterwards whether it really helped the people it was meant for.
 
 <details>
 <summary>🇰🇷 한글 소개 보기</summary>
 
 <br>
 
-**가천대학교 스마트시티학과·도시계획학 전공**에서 교통과 도시 데이터를 공부하고 있는 유병욱입니다. 사람과 차량이 도시에서 어떻게 움직이는지 분석하고, 그 결과를 지도와 시뮬레이션, 웹 서비스로 만드는 일에 관심이 있어요.
+**출발점.** 저는 인덕대학교 **토목공학과**(2021–2023)에서 도로, 교량, 비탈면, 기초 같은 구조물을 어떻게 설계하고 짓고 안전하게 유지하는지 배웠어요. 그때 생긴 습관이 지금도 남아 있어요. 정책을 말하기 전에 도로 폭, 교차로, 걸어가는 거리 같은 **물리적인 도시**를 먼저 보는 거예요. 2025년에는 "다 지어진 도시가 정말 사람에게 맞게 작동하는가?"라는 다음 질문을 하고 싶어서 **가천대학교 스마트시티학과·도시계획학 전공**으로 왔어요.
 
-'스마트시티의 이론과 실제'와 '스마트교통물류' 수업에서 도로망 기반 택시 배차 시뮬레이션, 머신러닝 통행속도 예측, 서울 생활이동(OD) 데이터 분석을 했어요. 캡스톤디자인에서는 팀원들과 함께 성동구 젠트리피케이션 전조를 100m 격자 단위로 탐지하고 AI가 원인을 설명해 주는 대시보드를 만들었어요. 성균관대학교 주관 인문사회융합인재양성단(HUSS) 커뮤니티 프로그램에서는 정책 지원금까지 반영한 청년 실질 주거비 진단 서비스 **집구해조**를 개발해 배포했어요.
+**관심 분야.** 제 작업은 세 가지가 만나는 곳에 있어요.
+
+- **교통·모빌리티**: 실제 도로망 위의 택시 수요와 배차, 서울 생활이동(OD), 통행속도 예측, 보행 노인과 PM 사고 다발 지역, VISSIM으로 본 정체 교차로, 그리고 매일 타는 교내 셔틀까지
+- **도시계획**: 서울 N분 도시 접근성, 용산어린이정원 개방 전후 공원 접근성, 혁신도시·기업도시에 사람들이 정말 *정착*하는지, 공공임대 소셜믹스, 도시재생, 신도시 공급 지연
+- **데이터·AI**: 공간분석(GeoPandas, OSMnx, H3, QGIS), 머신러닝(LightGBM, 전력 계량값 예측 MLP), 최적화(OR-Tools, 하모니서치), Claude로 만든 AI 도구
+
+**자꾸 돌아오는 질문.** 돌아보면 제 프로젝트는 같은 사람들을 자주 향해 있어요. **이동 반경이 가장 짧은 사람들, 특히 고령자**예요. N분 도시 연구에서는 노인과 유아의 접근성이 가장 낮았고, 따릉이와 공원 연구에서는 고령 주민에게 무엇이 달라졌는지를 봤어요. 교통사고 프로젝트는 보행 노인에 초점을 맞췄고, 에세이 한 편은 초고령사회의 고독사를 다뤘어요. 저는 평균보다 **평균 아래에 놓인 사람**이 더 궁금해요.
+
+**일하는 방식.**
+
+- **눈에 보이는 불편에서 시작해요.** 줄 서서 타는 셔틀, 운전하며 느낀 속도 제한, 학원가 앞 교차로, 집 근처 신도시처럼 제 질문은 대부분 일상의 불편에서 나왔어요.
+- **끝까지 만들어요.** 분석은 지도, 시뮬레이션, 대시보드, 배포된 서비스가 돼요. 캡스톤 팀과는 100m 격자 단위로 젠트리피케이션 전조를 찾는 AI 대시보드를 만들었고, 성균관대 **HUSS 커뮤니티 프로그램**에서는 정책 지원금까지 반영한 청년 실질 주거비 진단 서비스 **집구해조**를 만들어 배포했어요.
+- **숫자가 말하지 못하는 것도 적어요.** 시간 순서로 검증하고, 현장 답사를 로드뷰로 대신했다면 그렇다고 쓰고, 제 설계 검토와 실제 사용자 검증을 구분해요. 부풀린 결과보다 분명한 한계가 더 쓸모 있다고 생각해요.
+- **계속 돌아가는 시스템을 좋아해요.** 매일 아침 뉴스를 모아 한국어 형태소 분석으로 키워드를 뽑고 옵시디언에 노트로 쌓는 AI 파이프라인을 만들어, 매일 조금씩 상식을 쌓고 있어요.
+
+**앞으로.** **데이터와 현장이 만나는** 도시계획·교통 문제를 다루고 싶어요. 다음 버스 노선, 공원, 공공임대가 어디에 들어가야 하는지 정하고, 그 뒤에 정말 필요한 사람에게 도움이 됐는지까지 확인하는 일이에요.
 
 </details>
 
