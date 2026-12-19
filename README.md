@@ -1,26 +1,171 @@
-## 안녕하세요, Yu Byunguk입니다 👋
+# Hi, I'm Yu Byunguk (유병욱)
 
-**교통·도시 데이터**로 이동 패턴을 분석하고 시뮬레이션하는 걸 좋아해요. 요즘은 AI 에이전트로 반복 작업을 자동화하는 데 관심이 많아요.
+**Mobility & Urban Data Analysis | Spatial Simulation | Data-driven Web Services**
 
-### 🚕 프로젝트
-| 프로젝트 | 내용 |
+I analyze how people and vehicles move through cities, and turn the results into maps, simulations, and web services people can actually use.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=pandas&logoColor=white)
+![OSMnx](https://img.shields.io/badge/OSMnx-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+## About Me
+
+I'm an undergraduate student at **Gachon University** studying how data can make urban mobility work better. In my coursework on **smart cities** and **smart transportation & logistics**, I have built a road-network-based taxi dispatch simulation, a machine-learning model for road speed prediction, and analyses of Seoul's origin–destination (OD) mobility data.
+
+I like taking an analysis all the way to something usable. In my capstone team, we built an AI-assisted dashboard that detects early signs of gentrification at the 100 m grid level. Through Sungkyunkwan University's **HUSS community program**, I developed and deployed **Jipguhaejo**, a web service that calculates young people's *real* housing costs after policy subsidies.
+
+<details>
+<summary>🇰🇷 한글 소개 보기</summary>
+
+<br>
+
+**가천대학교**에서 교통과 도시 데이터를 공부하고 있는 유병욱입니다. 사람과 차량이 도시에서 어떻게 움직이는지 분석하고, 그 결과를 지도와 시뮬레이션, 웹 서비스로 만드는 일에 관심이 있어요.
+
+'스마트시티의 이론과 실제'와 '스마트교통물류' 수업에서 도로망 기반 택시 배차 시뮬레이션, 머신러닝 통행속도 예측, 서울 생활이동(OD) 데이터 분석을 했어요. 캡스톤디자인에서는 팀원들과 함께 성동구 젠트리피케이션 전조를 100m 격자 단위로 탐지하고 AI가 원인을 설명해 주는 대시보드를 만들었어요. 성균관대학교 주관 인문사회융합인재양성단(HUSS) 커뮤니티 프로그램에서는 정책 지원금까지 반영한 청년 실질 주거비 진단 서비스 **집구해조**를 개발해 배포했어요.
+
+</details>
+
+## Selected Work
+
+Each card shows a real output from the project. Click a link to see the full analysis.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚕 Seongnam Taxi Dispatch Simulation
+
+<a href="https://github.com/yubee925/seongnam-taxi-dispatch-simulation"><img src="https://raw.githubusercontent.com/yubee925/seongnam-taxi-dispatch-simulation/main/image/fleet_service_level.png" width="100%"></a>
+
+Simulated morning taxi dispatch on Seongnam's road network with 3,340 real calls to find the fleet size that balances operating cost and passenger waiting time. Result: **about 350 taxis**, with an average wait of about 5 minutes.
+
+<sub>Preview: service rate and waiting time by fleet size, averaged over 5 runs. Travel speed is fixed at 25 km/h.</sub>
+
+[Repository](https://github.com/yubee925/seongnam-taxi-dispatch-simulation) · [Matching demo](https://yubee925.github.io/seongnam-taxi-dispatch-simulation)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏙️ Seongdong Gentrification Early-Warning Dashboard
+
+<a href="https://vercel-lac-eight-98.vercel.app/dashboard/index_llm_recommend.html"><img src="https://raw.githubusercontent.com/yubee925/Capstone-Design-2/main/outputs/seongdong_grid_risk_map.png" width="100%"></a>
+
+Scored gentrification risk for 17 neighborhoods and every 100 m grid cell using population, consumption, business turnover, franchise, and pop-up store indicators. An AI agent explains why an area is at risk and what policy could respond. *(Capstone, team of 3)*
+
+<sub>Preview: grid-level weight W (commercial density + transit/road access). Scores are relative within Seongdong-gu, not absolute risk.</sub>
+
+[Live dashboard](https://vercel-lac-eight-98.vercel.app/dashboard/index_llm_recommend.html) · [Repository](https://github.com/yubee925/Capstone-Design-2)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔄 Seoul OD Mobility Flows
+
+<a href="https://github.com/yubee925/od-flow-visualization"><img src="https://raw.githubusercontent.com/yubee925/od-flow-visualization/main/image/od_change_2024_2025.png" width="100%"></a>
+
+Processed about 11.6 million mobility records into neighborhood-to-neighborhood flows, mapped them, and compared 2024 with 2025. Trips within Seoul grew **10.3%**, and about 70% were shorter than 5 km.
+
+<sub>Preview: OD pairs with the largest increase and decrease between March 20, 2024 and March 20, 2025.</sub>
+
+[Repository](https://github.com/yubee925/od-flow-visualization) · [Flowmap](https://app.flowmap.city/public/5e571c67-0909-4176-9076-eb156aece67b)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛣️ Jeju Road Speed Prediction
+
+<a href="https://github.com/yubee925/jeju-road-speed-prediction"><img src="https://raw.githubusercontent.com/yubee925/jeju-road-speed-prediction/main/image/speed_map.png" width="100%"></a>
+
+Predicted average travel speed for Jeju road links from road attributes and time of day, trained on 4.7 million rows. LightGBM reached an MAE of **3.51 km/h**, cutting error by about 74% compared with the overall mean.
+
+<sub>Preview: observed average speed by road link. Validation used a time-based split (train to June 2022, test on July 2022).</sub>
+
+[Repository](https://github.com/yubee925/jeju-road-speed-prediction)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🏠 Jipguhaejo: Real Housing Cost for Young Adults
+
+A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly cost using actual rent transaction data, matches users with 12 youth housing policies, and recommends homes with the lowest real cost after subsidies. Built with Next.js, TypeScript, Leaflet, and the Claude API, with unit and end-to-end tests. *(Sungkyunkwan University HUSS community program, Sep–Oct 2026)*
+
+[Visit the service](https://jipguhaejo.vercel.app) · [Repository](https://github.com/yubee925/jipguhaejo)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+
+<br>
+
+| Project | What it shows |
 |---|---|
-| [seongnam-taxi-dispatch-simulation](https://github.com/yubee925/seongnam-taxi-dispatch-simulation) | 성남시 택시 배차 시뮬레이션 |
-| [seoul-taxi-pattern-analysis](https://github.com/yubee925/seoul-taxi-pattern-analysis) | 서울 택시 이동 패턴 분석 |
-| [jeju-road-speed-prediction](https://github.com/yubee925/jeju-road-speed-prediction) | 제주 도로 통행속도 예측 |
-| [seongnam-road-network](https://github.com/yubee925/seongnam-road-network) | 성남시 도로 네트워크 |
-| [od-flow-visualization](https://github.com/yubee925/od-flow-visualization) | OD(출발지-도착지) 흐름 시각화 |
-| [pop-data-analysis](https://github.com/yubee925/pop-data-analysis) | 인구 데이터 분석 |
-| [edge_detection](https://github.com/yubee925/edge_detection) | 엣지 검출 |
-| [**daily-briefing**](https://github.com/yubee925/daily-briefing) | 🤖 AI 자동 뉴스 브리핑 + 텍스트 마이닝 (아래 참고) |
+| [Seoul Taxi Pickup & Drop-off Patterns](https://github.com/yubee925/seoul-taxi-pattern-analysis) | About 600,000 taxi trips aggregated on an H3 hexagon grid. On Sunday mornings, taxis gather at airports and terminals. |
+| [Seongnam Road Network Analysis](https://github.com/yubee925/seongnam-road-network) | Shortest paths, 5/10/15-minute isochrones, and betweenness centrality on OpenStreetMap. Seongnam-daero is the key corridor. |
+| [Sobel Edge Detection Web Service](https://github.com/yubee925/edge_detection) | A Flask web service with a Sobel filter implemented from scratch in NumPy. |
+| [Capital Region Population Change](https://github.com/yubee925/pop-data-analysis) | An animated map of population change by city and district, 2008–2023. |
+| [Daily Briefing](https://github.com/yubee925/daily-briefing) | AI collects the news every morning, extracts keywords with Korean NLP (Kiwi + TF-IDF), and commits an Obsidian note. |
 
-### 📰 오늘의 데일리 브리핑
-매일 아침 Claude가 뉴스를 수집하고, 형태소 분석과 TF-IDF로 키워드를 뽑아 정리한 뒤 자동으로 커밋해요. 이 칸도 매일 자동으로 바뀌어요.
+<p>
+<img src="https://raw.githubusercontent.com/yubee925/seoul-taxi-pattern-analysis/main/image/peak_net_flow.png" width="49%">
+<img src="https://raw.githubusercontent.com/yubee925/seongnam-road-network/main/image/isochrone.png" width="24%">
+<img src="https://raw.githubusercontent.com/yubee925/edge_detection/main/image/demo.png" width="24%">
+</p>
+
+</details>
+
+## Areas of Interest
+
+- **Transport Networks & Simulation:** road-network routing, dispatch simulation, and fleet sizing that account for real operating constraints.
+- **Mobility Data & Spatiotemporal Analysis:** OD flows, taxi demand, and how movement patterns change by time and place.
+- **Spatial Visualization & Dashboards:** maps and dashboards that make analytical results easy to understand.
+- **Data-driven Web Services:** turning public data and analysis into deployed services people can use.
+
+<details>
+<summary>🇰🇷 한글 소개 보기</summary>
+
+<br>
+
+- **교통 네트워크와 시뮬레이션:** 도로망 경로 분석, 배차 시뮬레이션, 실제 운영 조건을 반영한 적정 차량 대수 산정
+- **이동 데이터와 시공간 분석:** OD 흐름, 택시 수요, 시간과 장소에 따른 이동 패턴 변화
+- **공간 시각화와 대시보드:** 분석 결과를 한눈에 이해할 수 있는 지도와 대시보드
+- **데이터 기반 웹 서비스:** 공공데이터와 분석 결과를 실제로 쓸 수 있는 서비스로 배포
+
+</details>
+
+## Methods & Tools
+
+| Area | Tools |
+|---|---|
+| Programming | Python, TypeScript / JavaScript, HTML/CSS |
+| Data analysis & ML | pandas, NumPy, scikit-learn, LightGBM |
+| Spatial analysis & mapping | GeoPandas, OSMnx, NetworkX, H3, Folium, Plotly, Leaflet, Flowmap.city |
+| Optimization & simulation | OR-Tools, SciPy, custom discrete-time simulation |
+| Web & deployment | Next.js, React, Flask, Node.js, Vercel, Render |
+| Workflow | Git/GitHub, Jupyter, Obsidian, Claude (AI-assisted development and automation) |
+
+I care about results that can be trusted: checking assumptions, validating on time-based splits, and stating clearly what a map or number does and does not show.
+
+## 📰 Today's Daily Briefing
+
+Every morning, an AI agent collects the news, extracts keywords with Korean NLP, and commits a note to [daily-briefing](https://github.com/yubee925/daily-briefing). This section updates automatically.
 
 <!-- BRIEFING:START -->
-**2026-12-19** · 오늘의 키워드: `AI` `휴전` `자율주행` `로보택시` `환율`
-→ [오늘 브리핑 읽기](https://github.com/yubee925/daily-briefing/blob/main/Briefings/2026/2026-12-19.md)
+**2026-12-19** · Today's keywords: `AI` `휴전` `자율주행` `로보택시` `환율`
+→ [Read today's briefing](https://github.com/yubee925/daily-briefing/blob/main/Briefings/2026/2026-12-19.md)
 <!-- BRIEFING:END -->
 
-### 🛠 Tools
-Python · Kiwi(형태소 분석) · Obsidian · Claude
+---
+
+[Explore my repositories](https://github.com/yubee925?tab=repositories)
