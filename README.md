@@ -19,11 +19,9 @@ I study how cities work for the people who live in them — how they move, where
 
 **What I look at.** My work sits where three things meet:
 
-- **Mobility** — taxi demand and dispatch on a real road network, Seoul's origin–destination flows, road speed prediction, accident hot spots for older pedestrians and e-scooters, a congested intersection simulated in VISSIM, and even my own campus shuttle.
+- **Mobility** — taxi demand and dispatch on a real road network, Seoul's origin–destination flows, road speed prediction, e-scooter (PM) accident hot spots, a congested intersection simulated in VISSIM, and even my own campus shuttle.
 - **Urban planning** — 15-minute-city accessibility in Seoul, park access before and after Yongsan Children's Garden opened, whether people really *settle* in Korea's innovation and enterprise cities, social mix in public housing, urban regeneration and new-town delays.
 - **Data & AI** — spatial analysis (GeoPandas, OSMnx, H3, QGIS), machine learning (LightGBM, an MLP that forecasts hourly power-meter data), optimization (OR-Tools, harmony search), and AI-assisted tools built with Claude.
-
-**A thread that keeps showing up.** Looking back, many of my projects end up asking about the same people: **older adults and others with the shortest reach**. In the 15-minute-city study, seniors and infants had the weakest access. In the bike-share and park studies, I measured what changed for older residents. My accident project focused on elderly pedestrians, and one of my essays was about dying alone in a super-aged society. I care less about averages and more about who falls below them.
 
 **How I work.**
 
@@ -43,11 +41,9 @@ I study how cities work for the people who live in them — how they move, where
 
 **관심 분야.** 제 작업은 세 가지가 만나는 곳에 있어요.
 
-- **교통·모빌리티**: 실제 도로망 위의 택시 수요와 배차, 서울 생활이동(OD), 통행속도 예측, 보행 노인과 PM 사고 다발 지역, VISSIM으로 본 정체 교차로, 그리고 매일 타는 교내 셔틀까지
+- **교통·모빌리티**: 실제 도로망 위의 택시 수요와 배차, 서울 생활이동(OD), 통행속도 예측, PM 사고 다발 지역, VISSIM으로 본 정체 교차로, 그리고 매일 타는 교내 셔틀까지
 - **도시계획**: 서울 N분 도시 접근성, 용산어린이정원 개방 전후 공원 접근성, 혁신도시·기업도시에 사람들이 정말 *정착*하는지, 공공임대 소셜믹스, 도시재생, 신도시 공급 지연
 - **데이터·AI**: 공간분석(GeoPandas, OSMnx, H3, QGIS), 머신러닝(LightGBM, 전력 계량값 예측 MLP), 최적화(OR-Tools, 하모니서치), Claude로 만든 AI 도구
-
-**자꾸 돌아오는 질문.** 돌아보면 제 프로젝트는 같은 사람들을 자주 향해 있어요. **이동 반경이 가장 짧은 사람들, 특히 고령자**예요. N분 도시 연구에서는 노인과 유아의 접근성이 가장 낮았고, 따릉이와 공원 연구에서는 고령 주민에게 무엇이 달라졌는지를 봤어요. 교통사고 프로젝트는 보행 노인에 초점을 맞췄고, 에세이 한 편은 초고령사회의 고독사를 다뤘어요. 저는 평균보다 **평균 아래에 놓인 사람**이 더 궁금해요.
 
 **일하는 방식.**
 
