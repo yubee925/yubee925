@@ -1,6 +1,6 @@
 # Hi, I'm Yu Byunguk (유병욱)
 
-**Urban Planning × Mobility Data | From civil engineering to smart cities | Turning everyday problems into maps, models and services**
+**Urban Planning × Mobility Data | Turning everyday problems into maps, models and services**
 
 I study how cities work for the people who live in them — how they move, where they can reach, and who gets left out — and I try to carry every question all the way from data to something people can see and use.
 
@@ -15,7 +15,7 @@ I study how cities work for the people who live in them — how they move, where
 
 ## About Me
 
-**Where I come from.** I started in **civil engineering** at Induk University (2021–2023), learning how roads, bridges, slopes and foundations are designed, built and kept safe. That gave me a habit I still rely on: think about the physical city first — the road width, the intersection, the walking distance — before talking about policy. In 2025 I moved to **Gachon University's Smart City & Urban Planning** program to ask the next question: *once the city is built, does it actually work for people?*
+**Where I study.** I'm an undergraduate in **Smart City & Urban Planning at Gachon University** (2025–). The program sits between urban planning and data, and that is exactly where I like to be: I look at the physical city first — the road width, the intersection, the walking distance — and then ask the question that matters most to me: *does the city actually work for the people who live in it?*
 
 **What I look at.** My work sits where three things meet:
 
@@ -39,7 +39,7 @@ I study how cities work for the people who live in them — how they move, where
 
 <br>
 
-**출발점.** 저는 인덕대학교 **토목공학과**(2021–2023)에서 도로, 교량, 비탈면, 기초 같은 구조물을 어떻게 설계하고 짓고 안전하게 유지하는지 배웠어요. 그때 생긴 습관이 지금도 남아 있어요. 정책을 말하기 전에 도로 폭, 교차로, 걸어가는 거리 같은 **물리적인 도시**를 먼저 보는 거예요. 2025년에는 "다 지어진 도시가 정말 사람에게 맞게 작동하는가?"라는 다음 질문을 하고 싶어서 **가천대학교 스마트시티학과·도시계획학 전공**으로 왔어요.
+**공부하는 곳.** 저는 **가천대학교 스마트시티학과·도시계획학 전공**(2025–)에서 공부하고 있어요. 도시계획과 데이터가 만나는 전공인데, 저도 딱 그 사이가 좋아요. 정책을 말하기 전에 도로 폭, 교차로, 걸어가는 거리 같은 물리적인 도시를 먼저 보고, 그다음 제게 가장 중요한 질문을 해요. "이 도시는 정말 사는 사람에게 맞게 작동하는가?"
 
 **관심 분야.** 제 작업은 세 가지가 만나는 곳에 있어요.
 
