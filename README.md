@@ -160,12 +160,16 @@ A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly
 | 2026-2 캡스톤디자인1 | [원주 혁신도시 vs 기업도시 정착 수준 비교](https://github.com/yubee925/wonju-settlement-study) |
 | 2026-2 도시빅데이터분석 | [용산구 행정동별 공원 접근성 진단](https://github.com/yubee925/yongsan-park-access) |
 | 2026-2 창업프로젝트 | [성북구 1인 가구 분리배출 키트](https://github.com/yubee925/recycling-kit-startup) |
-| 2026-2 생각공학 | [하모니서치 활용 과제 제안 (주택 NPV · 공공임대 입지)](https://github.com/yubee925/harmony-search-housing) |
+| 2026-2 생각공학 | [하모니서치 활용 과제 제안 (주택 NPV · 공공임대 입지)](https://github.com/yubee925/harmony-search-housing) · [MLP 수도권 전력 예측 (2조 팀플)](https://github.com/yubee925/mlp-power-forecast) |
+| 2026-2 시스템공학 (팀플) | [거북선 제조 프로젝트 위험분류체계 RBS · Bow-Tie](https://github.com/yubee925/turtle-ship-risk-rbs) |
 | 2026-2 부동산개발 및 투자분석 | [부동산 타당성·가치평가·조성원가·Huff 상권 엑셀 모델](https://github.com/yubee925/real-estate-investment-analysis) |
+| 2026-1 교통시뮬레이션 | [중계구민체육센터 교차로 VISSIM 신호 운영 검토](https://github.com/yubee925/traffic-simulation-junggye) |
+| 2026-1 도시계획사 (8조 팀플) | [영원한 하층계급의 도시](https://github.com/yubee925/planning-history-underclass-city) |
 | 2026-1 도시주택론 | [주거 격차 연구계획서](https://github.com/yubee925/housing-research-plan) · [에세이 2편](https://github.com/yubee925/housing-essays) |
 | 2025-2 스마트신도시개발론 | [소셜믹스 전략 방안](https://github.com/yubee925/social-mix-strategy) · [별내신도시 답사계획](https://github.com/yubee925/byeollae-field-trip) |
 | 2025-2 도시설계론 (팀 발표) | [사용가치와 교환가치 (2조 팀플)](https://github.com/yubee925/urban-design-presentations) · [구리전통시장 개선안 (팀플)](https://github.com/yubee925/urban-design-presentations) |
-| 2025-2 도시재생론 | [도시재생 사례 에세이 3편](https://github.com/yubee925/urban-regeneration-essays) |
+| 2025-2 도시재생론 | [도시재생 사례 에세이 3편](https://github.com/yubee925/urban-regeneration-essays) · [공유자전거와 고령자 이동권 (팀플, 보고서 작성)](https://github.com/yubee925/urban-regeneration-bikeshare) |
+| 2025-2 P-실무프로젝트 (팀플) | [서울시 유형별 교통사고 분석 "무운을 빕니다"](https://github.com/yubee925/p-project-traffic-accidents) |
 | 2025-2 교통계획론 | [안전속도 5030 발표](https://github.com/yubee925/speed-limit-5030) |
 | 2025-2 스마트교통물류 | [교내 셔틀 '무당이' 혼잡도](https://github.com/yubee925/muddangi-shuttle) |
 | 2025-1 도시 및 교통지리학 | [서울 N분 도시 현황 분석](https://github.com/yubee925/seoul-15min-city) |
