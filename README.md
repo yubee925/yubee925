@@ -21,7 +21,7 @@ I see planning and transportation as one subject. Where homes, parks and offices
 
 **On the ground, too.** In summer 2025 I worked as a Seoul Youth City Supporter in the Bus Policy Division of Seoul's Transportation Office, inspecting 277 roadside bus stops in Nowon and Jungnang one by one — shelter structures, broken benches and glass, route maps, bus information terminals and the street furniture around them. It taught me that a single stop dot on a map is really a small space shared by many facilities and many managers. In summer 2026 I did a field internship at Yangji, an urban planning firm, where I coded and tallied 967 resident surveys for Sacheon's rural space restructuring plan across 14 districts and mapped the results village by village in QGIS. I learned how the rural space restructuring program works, and also saw that residents ask less about the program itself than about the long-awaited local projects they have wanted for years.
 
-**Tools.** Spatial analysis (GeoPandas, OSMnx, H3, QGIS), machine learning (LightGBM, an MLP that forecasts hourly power-meter data), optimization (OR-Tools, harmony search), and AI-assisted tools built with Claude.
+**Tools.** Spatial analysis (GeoPandas, OSMnx, H3, QGIS), machine learning (LightGBM, an MLP that forecasts hourly power-meter data), optimization (OR-Tools, harmony search), field surveys and data entry (Excel, Google Forms — from the bus stop inspection and the Yangji internship), and AI-assisted tools built with Claude.
 
 **How I work.**
 
@@ -43,7 +43,7 @@ I see planning and transportation as one subject. Where homes, parks and offices
 
 **현장에서도 봤어요.** 2025년 여름 서울시 청년 시정 서포터즈로 서울시 교통실 버스정책과에서 일하며 노원구·중랑구 가로변 버스정류소 277곳을 직접 점검했어요. 승차대 구조물, 의자·유리 파손, 노선도, BIT, 주변 시설물을 하나씩 확인하면서, 지도 속 정류소 점 하나가 실제로는 여러 시설과 관리 주체가 얽힌 공간이라는 걸 배웠어요. 2026년 여름에는 ㈜양지 도시건축연구소 현장실습에서 사천시 농촌공간 재구조화 계획의 주민 설문지 967부를 14개 읍·면·동별로 코딩·집계하고, QGIS로 리·마을 단위 지도를 만들었어요. 농촌공간 재구조화라는 사업을 배웠고, 주민들은 이 사업과는 다르게 본인들이 오래 원해 온 숙원사업들을 요구한다는 걸 알게 됐어요.
 
-**도구.** 공간분석(GeoPandas, OSMnx, H3, QGIS), 머신러닝(LightGBM, 전력 계량값 예측 MLP), 최적화(OR-Tools, 하모니서치), Claude로 만든 AI 도구
+**도구.** 공간분석(GeoPandas, OSMnx, H3, QGIS), 머신러닝(LightGBM, 전력 계량값 예측 MLP), 최적화(OR-Tools, 하모니서치), 현장조사·설문 정리(Excel, Google Forms — 서울시 정류소 점검과 양지 현장실습), Claude로 만든 AI 도구
 
 **일하는 방식.**
 
