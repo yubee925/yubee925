@@ -28,7 +28,7 @@ I see planning and transportation as one subject. Where homes, parks and offices
 - **I write down the limits too.** I validate on time-based splits, write down when a field survey was replaced by Street View, and separate my own design review from real user testing. A clear limit is more useful than an inflated result.
 - **I like systems that keep running.** I set up an AI pipeline that collects the news every morning, extracts keywords with Korean NLP and files a note into my Obsidian knowledge base — a small daily habit of staying curious.
 
-**Where I'm heading.** I want to work where **land-use planning and transport planning are decided together**: placing the next housing complex, park or bus route as one plan, and checking afterwards whether people can really reach what they need.
+**Where I'm heading.** I want to work where **Urban planning and Transport planning are decided together**: placing the next housing complex, park or bus route as one plan, and checking afterwards whether people can really reach what they need.
 
 <details>
 <summary>🇰🇷 한글 소개 보기</summary>
