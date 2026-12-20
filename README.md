@@ -156,7 +156,7 @@ A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly
 | 2026-2 캡스톤디자인1 | [원주 혁신도시 vs 기업도시 정착 수준 비교](https://github.com/yubee925/wonju-settlement-study) |
 | 2026-2 도시빅데이터분석 | [용산구 행정동별 공원 접근성 진단](https://github.com/yubee925/yongsan-park-access) |
 | 2026-2 창업프로젝트 | [성북구 1인 가구 분리배출 키트](https://github.com/yubee925/recycling-kit-startup) |
-| 2026-2 생각공학 | [하모니서치 알고리즘 최적화 (주택 NPV · 공공임대 입지)](https://github.com/yubee925/harmony-search-housing) |
+| 2026-2 생각공학 | [하모니서치 활용 과제 제안 (주택 NPV · 공공임대 입지)](https://github.com/yubee925/harmony-search-housing) |
 | 2026-2 부동산개발 및 투자분석 | [부동산 타당성·가치평가·조성원가·Huff 상권 엑셀 모델](https://github.com/yubee925/real-estate-investment-analysis) |
 | 2026-1 도시주택론 | [주거 격차 연구계획서](https://github.com/yubee925/housing-research-plan) · [에세이 2편](https://github.com/yubee925/housing-essays) |
 | 2025-2 스마트신도시개발론 | [소셜믹스 전략 방안](https://github.com/yubee925/social-mix-strategy) · [별내신도시 답사계획](https://github.com/yubee925/byeollae-field-trip) |
