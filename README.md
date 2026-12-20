@@ -164,6 +164,7 @@ A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly
 | 2026-2 부동산개발 및 투자분석 | [부동산 타당성·가치평가·조성원가·Huff 상권 엑셀 모델](https://github.com/yubee925/real-estate-investment-analysis) |
 | 2026-1 도시주택론 | [주거 격차 연구계획서](https://github.com/yubee925/housing-research-plan) · [에세이 2편](https://github.com/yubee925/housing-essays) |
 | 2025-2 스마트신도시개발론 | [소셜믹스 전략 방안](https://github.com/yubee925/social-mix-strategy) · [별내신도시 답사계획](https://github.com/yubee925/byeollae-field-trip) |
+| 2025-2 도시설계론 (팀 발표) | [사용가치와 교환가치 (2조)](https://github.com/yubee925/urban-design-presentations) · [구리전통시장 개선안](https://github.com/yubee925/urban-design-presentations) |
 | 2025-2 도시재생론 | [도시재생 사례 에세이 3편](https://github.com/yubee925/urban-regeneration-essays) |
 | 2025-2 교통계획론 | [안전속도 5030 발표](https://github.com/yubee925/speed-limit-5030) |
 | 2025-2 스마트교통물류 | [교내 셔틀 '무당이' 혼잡도](https://github.com/yubee925/muddangi-shuttle) |
