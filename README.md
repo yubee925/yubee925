@@ -180,7 +180,7 @@ A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly
 
 | Period | Activity |
 |---|---|
-| 2026.6–7 | [Field internship at Yangji — Sacheon rural space resident survey](https://github.com/yubee925/sacheon-rural-survey-internship) · ㈜양지 도시건축연구소 현장실습 (967 surveys coded, 14 districts, QGIS mapping) |
+| 2026.6–7 | [Field Internship at Yangji — Sacheon rural resident survey](https://github.com/yubee925/yangji-field-internship) · ㈜양지 도시건축연구소 현장실습 (967 surveys coded, 14 districts, QGIS mapping) |
 | 2025.7–8 | [Seoul Youth City Supporters — Seoul city bus stop inspection](https://github.com/yubee925/seoul-youth-city-supporters) · 서울시 청년 시정 서포터즈, 교통실 버스정책과 (277 stops in Nowon·Jungnang) |
 
 ## Areas of Interest
