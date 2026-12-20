@@ -166,7 +166,8 @@ A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly
 | 2025-1 도시 및 교통지리학 | [서울 N분 도시 현황 분석](https://github.com/yubee925/seoul-15min-city) |
 | 2025-1 기후변화와 지속가능성 | [핸드드라이어 vs 페이퍼타월 LCA](https://github.com/yubee925/lca-hand-drying) |
 | 2025-1 스마트빌딩 | [강의실 조도 자동조절 시스템](https://github.com/yubee925/smart-building-lighting) |
-| 2025-1 스마트시티의 이론과 실제 | [토지거래허가제 정리](https://github.com/yubee925/land-transaction-permit) |
+| 2025-1 스마트시티의 이론과 실제 | [토지거래허가제 정리 · 꾸리치바 발표](https://github.com/yubee925/land-transaction-permit) |
+| 2025-1 도시사회통계학 | [노원구 아동 인구와 유치원 수 상관분석](https://github.com/yubee925/nowon-kindergarten-stats) |
 
 </details>
 
