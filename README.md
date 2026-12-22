@@ -146,15 +146,15 @@ Shortest paths, 5/10/15-minute isochrones and betweenness centrality on OpenStre
 <tr>
 <td width="33%" valign="top">
 
-### 🛣️ Jeju Road Speed Prediction
+### ⚡ Capital Region Power Forecast (MLP)
 
-<a href="https://github.com/yubee925/jeju-road-speed-prediction"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/jeju-speed.jpg" alt="Jeju Road Speed Prediction" width="100%"></a>
+<a href="https://github.com/yubee925/mlp-power-forecast"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/mlp-power.jpg" alt="Capital Region Power Forecast (MLP)" width="100%"></a>
 
-Predicted travel speed for Jeju road links from 4.7 million rows. LightGBM reached an MAE of **3.51 km/h**, about 74% lower error than the overall mean.
+Forecast hourly power metering for Seoul and Gyeonggi from weather and time features with an Excel VBA neural network. Test R² **0.745** on 2025 data. *(Team of 3)*
 
-<sub>Preview: average speed by day and hour, and actual vs. predicted speed on one road link (July 2022).</sub>
+<sub>Preview: actual vs. predicted load for one winter and one summer week in 2025.</sub>
 
-[Repository](https://github.com/yubee925/jeju-road-speed-prediction)
+[Repository](https://github.com/yubee925/mlp-power-forecast)
 
 </td>
 <td width="33%" valign="top">
@@ -193,6 +193,7 @@ Compared Wonju's innovation city and enterprise city by household type, with tra
 
 | Project | What it shows |
 |---|---|
+| [Jeju Road Speed Prediction](https://github.com/yubee925/jeju-road-speed-prediction) | Travel speed predicted for Jeju road links from 4.7 million rows. LightGBM reached an MAE of 3.51 km/h, about 74% lower error than the overall mean. |
 | [Sobel Edge Detection Web Service](https://github.com/yubee925/edge_detection) | A Flask web service with a Sobel filter implemented from scratch in NumPy. |
 | [Capital Region Population Change](https://github.com/yubee925/pop-data-analysis) | An animated map of population change by city and district, 2008–2023. |
 
