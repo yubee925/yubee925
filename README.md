@@ -152,7 +152,7 @@ Shortest paths, 5/10/15-minute isochrones and betweenness centrality on OpenStre
 
 Predicted travel speed for Jeju road links from 4.7 million rows. LightGBM reached an MAE of **3.51 km/h**, about 74% lower error than the overall mean.
 
-<sub>Preview: observed average speed by road link (time-based validation).</sub>
+<sub>Preview: average speed by day and hour, and actual vs. predicted speed on one road link (July 2022).</sub>
 
 [Repository](https://github.com/yubee925/jeju-road-speed-prediction)
 
