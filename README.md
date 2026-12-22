@@ -62,71 +62,125 @@ Each card shows a real output from the project. Click a link to see the full ana
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🚕 Seongnam Taxi Dispatch Simulation
+### 🏠 Jipguhaejo: Real Housing Cost
 
-<a href="https://github.com/yubee925/seongnam-taxi-dispatch-simulation"><img src="https://raw.githubusercontent.com/yubee925/seongnam-taxi-dispatch-simulation/main/image/fleet_service_level.png" width="100%"></a>
+<a href="https://jipguhaejo.vercel.app"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/jipguhaejo.jpg" alt="Jipguhaejo: Real Housing Cost" width="100%"></a>
 
-Simulated morning taxi dispatch on Seongnam's road network with 3,340 real calls to find the fleet size that balances operating cost and passenger waiting time. Result: **about 350 taxis**, with an average wait of about 5 minutes.
+A deployed service for Gwangjin-gu that turns deposits into monthly cost, matches **12 youth housing policies** and recommends homes with the lowest real cost after subsidies. *(SKKU HUSS program, 2026)*
 
-<sub>Preview: service rate and waiting time by fleet size, averaged over 5 runs. Travel speed is fixed at 25 km/h.</sub>
+<sub>Preview: real monthly housing cost by neighborhood.</sub>
 
-[Repository](https://github.com/yubee925/seongnam-taxi-dispatch-simulation) · [Matching demo](https://yubee925.github.io/seongnam-taxi-dispatch-simulation)
+[Visit the service](https://jipguhaejo.vercel.app) · [Repository](https://github.com/yubee925/jipguhaejo)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🏙️ Seongdong Gentrification Early-Warning Dashboard
+### 🏙️ Seongdong Gentrification Early Warning
 
-<a href="https://vercel-lac-eight-98.vercel.app/dashboard/index_llm_recommend.html"><img src="https://raw.githubusercontent.com/yubee925/Capstone-Design-2/main/outputs/seongdong_grid_risk_map.png" width="100%"></a>
+<a href="https://vercel-lac-eight-98.vercel.app/dashboard/index_llm_recommend.html"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/seongdong.jpg" alt="Seongdong Gentrification Early Warning" width="100%"></a>
 
-Scored gentrification risk for 17 neighborhoods and every 100 m grid cell using population, consumption, business turnover, franchise, and pop-up store indicators. An AI agent explains why an area is at risk and what policy could respond. *(Capstone, team of 3)*
+Scored gentrification risk for **17 neighborhoods** and every 100 m grid cell from population, consumption, business turnover and pop-up store data. An AI agent explains the risk. *(Capstone, team of 3)*
 
-<sub>Preview: grid-level weight W (commercial density + transit/road access). Scores compare neighborhoods within Seongdong-gu.</sub>
+<sub>Preview: risk tiers by neighborhood, compared within Seongdong-gu.</sub>
 
 [Live dashboard](https://vercel-lac-eight-98.vercel.app/dashboard/index_llm_recommend.html) · [Repository](https://github.com/yubee925/Capstone-Design-2)
 
 </td>
+<td width="33%" valign="top">
+
+### 🚕 Seongnam Taxi Dispatch Simulation
+
+<a href="https://github.com/yubee925/seongnam-taxi-dispatch-simulation"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/taxi-dispatch.jpg" alt="Seongnam Taxi Dispatch Simulation" width="100%"></a>
+
+Simulated morning dispatch on Seongnam's road network with 3,340 real calls. Result: **about 350 taxis**, with an average wait of about 5 minutes.
+
+<sub>Preview: service rate and waiting time by fleet size (5 runs, 25 km/h).</sub>
+
+[Repository](https://github.com/yubee925/seongnam-taxi-dispatch-simulation) · [Matching demo](https://yubee925.github.io/seongnam-taxi-dispatch-simulation)
+
+</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🔄 Seoul OD Mobility Flows
 
-<a href="https://github.com/yubee925/od-flow-visualization"><img src="https://raw.githubusercontent.com/yubee925/od-flow-visualization/main/image/od_change_2024_2025.png" width="100%"></a>
+<a href="https://github.com/yubee925/od-flow-visualization"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/od-flows.jpg" alt="Seoul OD Mobility Flows" width="100%"></a>
 
-Processed about 11.6 million mobility records into neighborhood-to-neighborhood flows, mapped them, and compared 2024 with 2025. Trips within Seoul grew **10.3%**, and about 70% were shorter than 5 km.
+Processed about 11.6 million mobility records into neighborhood-to-neighborhood flows and compared 2024 with 2025. Trips within Seoul grew **10.3%**.
 
-<sub>Preview: OD pairs with the largest increase and decrease between March 20, 2024 and March 20, 2025.</sub>
+<sub>Preview: arrivals by neighborhood on March 20, 2025.</sub>
 
 [Repository](https://github.com/yubee925/od-flow-visualization) · [Flowmap](https://app.flowmap.city/public/5e571c67-0909-4176-9076-eb156aece67b)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🛣️ Jeju Road Speed Prediction
+### 🚖 Seoul Taxi Pickup & Drop-off Patterns
 
-<a href="https://github.com/yubee925/jeju-road-speed-prediction"><img src="https://raw.githubusercontent.com/yubee925/jeju-road-speed-prediction/main/image/speed_map.png" width="100%"></a>
+<a href="https://github.com/yubee925/seoul-taxi-pattern-analysis"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/taxi-pattern.jpg" alt="Seoul Taxi Pickup & Drop-off Patterns" width="100%"></a>
 
-Predicted average travel speed for Jeju road links from road attributes and time of day, trained on 4.7 million rows. LightGBM reached an MAE of **3.51 km/h**, cutting error by about 74% compared with the overall mean.
+Aggregated about **600,000 taxi trips** on an H3 hexagon grid. On Sunday mornings, taxis gather at airports and terminals.
 
-<sub>Preview: observed average speed by road link. Validation used a time-based split (train to June 2022, test on July 2022).</sub>
+<sub>Preview: pick-ups and drop-offs in the morning and evening peaks.</sub>
 
-[Repository](https://github.com/yubee925/jeju-road-speed-prediction)
+[Repository](https://github.com/yubee925/seoul-taxi-pattern-analysis)
+
+</td>
+<td width="33%" valign="top">
+
+### 🗺️ Seongnam Road Network Analysis
+
+<a href="https://github.com/yubee925/seongnam-road-network"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/road-network.jpg" alt="Seongnam Road Network Analysis" width="100%"></a>
+
+Shortest paths, 5/10/15-minute isochrones and betweenness centrality on OpenStreetMap. **Seongnam-daero** is the key corridor.
+
+<sub>Preview: top 5% roads by betweenness centrality.</sub>
+
+[Repository](https://github.com/yubee925/seongnam-road-network)
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="33%" valign="top">
 
-### 🏠 Jipguhaejo: Real Housing Cost for Young Adults
+### 🛣️ Jeju Road Speed Prediction
 
-A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly cost using actual rent transaction data, matches users with 12 youth housing policies, and recommends homes with the lowest real cost after subsidies. Built with Next.js, TypeScript, Leaflet, and the Claude API, with unit and end-to-end tests. *(Sungkyunkwan University HUSS community program, Sep–Oct 2026)*
+<a href="https://github.com/yubee925/jeju-road-speed-prediction"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/jeju-speed.jpg" alt="Jeju Road Speed Prediction" width="100%"></a>
 
-<a href="https://jipguhaejo.vercel.app"><img src="https://raw.githubusercontent.com/yubee925/jipguhaejo/main/docs/images/compare.jpg" alt="Jipguhaejo neighborhood comparison screen" width="100%"></a>
+Predicted travel speed for Jeju road links from 4.7 million rows. LightGBM reached an MAE of **3.51 km/h**, about 74% lower error than the overall mean.
 
-[Visit the service](https://jipguhaejo.vercel.app) · [Repository](https://github.com/yubee925/jipguhaejo)
+<sub>Preview: observed average speed by road link (time-based validation).</sub>
+
+[Repository](https://github.com/yubee925/jeju-road-speed-prediction)
+
+</td>
+<td width="33%" valign="top">
+
+### 🌳 Yongsan Park Access
+
+<a href="https://github.com/yubee925/yongsan-park-access"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/yongsan-park.jpg" alt="Yongsan Park Access" width="100%"></a>
+
+Measured park access before and after Yongsan Children's Garden opened, from its real gates. Measuring from the wall overstates the gain by **about 26%**.
+
+<sub>Preview: park area per person and 500 m access by neighborhood.</sub>
+
+[Repository](https://github.com/yubee925/yongsan-park-access)
+
+</td>
+<td width="33%" valign="top">
+
+### 🏘️ Wonju New Town Settlement
+
+<a href="https://github.com/yubee925/wonju-settlement-study"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/wonju.jpg" alt="Wonju New Town Settlement" width="100%"></a>
+
+Compared Wonju's innovation city and enterprise city by household type, with travel times on **112 routes** and a regression on 25 districts. *(Capstone Design 1)*
+
+<sub>Preview: population pyramids against all of Wonju (dotted line).</sub>
+
+[Repository](https://github.com/yubee925/wonju-settlement-study)
 
 </td>
 </tr>
@@ -139,15 +193,11 @@ A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly
 
 | Project | What it shows |
 |---|---|
-| [Seoul Taxi Pickup & Drop-off Patterns](https://github.com/yubee925/seoul-taxi-pattern-analysis) | About 600,000 taxi trips aggregated on an H3 hexagon grid. On Sunday mornings, taxis gather at airports and terminals. |
-| [Seongnam Road Network Analysis](https://github.com/yubee925/seongnam-road-network) | Shortest paths, 5/10/15-minute isochrones, and betweenness centrality on OpenStreetMap. Seongnam-daero is the key corridor. |
 | [Sobel Edge Detection Web Service](https://github.com/yubee925/edge_detection) | A Flask web service with a Sobel filter implemented from scratch in NumPy. |
 | [Capital Region Population Change](https://github.com/yubee925/pop-data-analysis) | An animated map of population change by city and district, 2008–2023. |
 
 <p>
-<img src="https://raw.githubusercontent.com/yubee925/seoul-taxi-pattern-analysis/main/image/peak_net_flow.png" width="49%">
-<img src="https://raw.githubusercontent.com/yubee925/seongnam-road-network/main/image/isochrone.png" width="24%">
-<img src="https://raw.githubusercontent.com/yubee925/edge_detection/main/image/demo.png" width="24%">
+<img src="https://raw.githubusercontent.com/yubee925/edge_detection/main/image/demo.png" width="49%">
 </p>
 
 </details>
