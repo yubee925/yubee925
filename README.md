@@ -131,15 +131,15 @@ Aggregated about **600,000 taxi trips** on an H3 hexagon grid. On Sunday morning
 </td>
 <td width="33%" valign="top">
 
-### 🚦 Junggye Intersection Signal Study (VISSIM)
+### 🗺️ Seongnam Road Network Analysis
 
-<a href="https://github.com/yubee925/traffic-simulation-junggye"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/vissim.jpg" alt="Junggye Intersection Signal Study (VISSIM)" width="100%"></a>
+<a href="https://github.com/yubee925/seongnam-road-network"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/road-network.jpg" alt="Seongnam Road Network Analysis" width="100%"></a>
 
-Counted traffic at a Nowon T-junction near an academy street, built it in **PTV VISSIM**, and tested a new signal split for the side road. Fewer stops, but some approaches waited longer.
+Shortest paths, 5/10/15-minute isochrones and betweenness centrality on OpenStreetMap. **Seongnam-daero** is the key corridor.
 
-<sub>Preview: VISSIM network of the current and improved signal plans.</sub>
+<sub>Preview: top 5% roads by betweenness centrality.</sub>
 
-[Repository](https://github.com/yubee925/traffic-simulation-junggye)
+[Repository](https://github.com/yubee925/seongnam-road-network)
 
 </td>
 </tr>
@@ -193,7 +193,6 @@ Compared Wonju's innovation city and enterprise city by household type, with tra
 
 | Project | What it shows |
 |---|---|
-| [Seongnam Road Network Analysis](https://github.com/yubee925/seongnam-road-network) | Shortest paths, 5/10/15-minute isochrones, and betweenness centrality on OpenStreetMap. Seongnam-daero is the key corridor. |
 | [Sobel Edge Detection Web Service](https://github.com/yubee925/edge_detection) | A Flask web service with a Sobel filter implemented from scratch in NumPy. |
 | [Capital Region Population Change](https://github.com/yubee925/pop-data-analysis) | An animated map of population change by city and district, 2008–2023. |
 
