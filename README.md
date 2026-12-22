@@ -80,6 +80,8 @@
 
 A deployed service for Gwangjin-gu that turns deposits into monthly cost, matches **12 youth housing policies** and recommends homes with the lowest real cost after subsidies. *(SKKU HUSS program, 2026)*
 
+<sub><code>Next.js · TypeScript · Leaflet · Claude API · Vitest · Playwright</code></sub>
+
 <sub>Preview: real monthly housing cost by neighborhood.</sub>
 
 [Visit the service](https://jipguhaejo.vercel.app) · [Repository](https://github.com/yubee925/jipguhaejo)
@@ -92,6 +94,8 @@ A deployed service for Gwangjin-gu that turns deposits into monthly cost, matche
 <a href="https://vercel-lac-eight-98.vercel.app/dashboard/index_llm_recommend.html"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/seongdong.jpg" alt="Seongdong Gentrification Early Warning" width="100%"></a>
 
 Scored gentrification risk for **17 neighborhoods** and every 100 m grid cell from population, consumption, business turnover and pop-up store data. An AI agent explains the risk. *(Capstone, team of 3)*
+
+<sub><code>Python · JavaScript · 100 m grid · Gemini API · Vercel</code></sub>
 
 <sub>Preview: risk tiers by neighborhood, compared within Seongdong-gu.</sub>
 
@@ -106,6 +110,8 @@ Scored gentrification risk for **17 neighborhoods** and every 100 m grid cell fr
 
 Simulated morning dispatch on Seongnam's road network with 3,340 real calls. Result: **about 350 taxis**, with an average wait of about 5 minutes.
 
+<sub><code>Python · OSMnx · GeoPandas · SciPy · discrete-time simulation</code></sub>
+
 <sub>Preview: service rate and waiting time by fleet size (5 runs, 25 km/h).</sub>
 
 [Repository](https://github.com/yubee925/seongnam-taxi-dispatch-simulation) · [Matching demo](https://yubee925.github.io/seongnam-taxi-dispatch-simulation)
@@ -115,11 +121,28 @@ Simulated morning dispatch on Seongnam's road network with 3,340 real calls. Res
 <tr>
 <td width="33%" valign="top">
 
+### 🛣️ Jeju Road Speed Prediction
+
+<a href="https://github.com/yubee925/jeju-road-speed-prediction"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/jeju-speed.jpg" alt="Jeju Road Speed Prediction" width="100%"></a>
+
+Predicted travel speed for Jeju road links from 4.7 million rows. LightGBM reached an MAE of **3.51 km/h**, about 74% lower error than the overall mean.
+
+<sub><code>Python · pandas · LightGBM · time-based validation</code></sub>
+
+<sub>Preview: average speed by day and hour, and actual vs. predicted speed on one road link (July 2022).</sub>
+
+[Repository](https://github.com/yubee925/jeju-road-speed-prediction)
+
+</td>
+<td width="33%" valign="top">
+
 ### 🔄 Seoul OD Mobility Flows
 
 <a href="https://github.com/yubee925/od-flow-visualization"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/od-flows.jpg" alt="Seoul OD Mobility Flows" width="100%"></a>
 
 Processed about 11.6 million mobility records into neighborhood-to-neighborhood flows and compared 2024 with 2025. Trips within Seoul grew **10.3%**.
+
+<sub><code>Python · pandas · GeoPandas · Parquet · Flowmap.city</code></sub>
 
 <sub>Preview: arrivals by neighborhood on March 20, 2025.</sub>
 
@@ -134,11 +157,15 @@ Processed about 11.6 million mobility records into neighborhood-to-neighborhood 
 
 Aggregated about **600,000 taxi trips** on an H3 hexagon grid. On Sunday mornings, taxis gather at airports and terminals.
 
+<sub><code>Python · H3 · GeoPandas · Folium</code></sub>
+
 <sub>Preview: pick-ups and drop-offs in the morning and evening peaks.</sub>
 
 [Repository](https://github.com/yubee925/seoul-taxi-pattern-analysis)
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 ### 🗺️ Seongnam Road Network Analysis
@@ -147,24 +174,11 @@ Aggregated about **600,000 taxi trips** on an H3 hexagon grid. On Sunday morning
 
 Shortest paths, 5/10/15-minute isochrones and betweenness centrality on OpenStreetMap. **Seongnam-daero** is the key corridor.
 
+<sub><code>Python · OSMnx · NetworkX · Folium</code></sub>
+
 <sub>Preview: top 5% roads by betweenness centrality.</sub>
 
 [Repository](https://github.com/yubee925/seongnam-road-network)
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-### 🛣️ Jeju Road Speed Prediction
-
-<a href="https://github.com/yubee925/jeju-road-speed-prediction"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/jeju-speed.jpg" alt="Jeju Road Speed Prediction" width="100%"></a>
-
-Predicted travel speed for Jeju road links from 4.7 million rows. LightGBM reached an MAE of **3.51 km/h**, about 74% lower error than the overall mean.
-
-<sub>Preview: average speed by day and hour, and actual vs. predicted speed on one road link (July 2022).</sub>
-
-[Repository](https://github.com/yubee925/jeju-road-speed-prediction)
 
 </td>
 <td width="33%" valign="top">
@@ -174,6 +188,8 @@ Predicted travel speed for Jeju road links from 4.7 million rows. LightGBM reach
 <a href="https://github.com/yubee925/yongsan-park-access"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/yongsan-park.jpg" alt="Yongsan Park Access" width="100%"></a>
 
 Measured park access before and after Yongsan Children's Garden opened, from its real gates. Measuring from the wall overstates the gain by **about 26%**.
+
+<sub><code>Python · GeoPandas · OpenStreetMap</code></sub>
 
 <sub>Preview: park area per person and 500 m access by neighborhood.</sub>
 
@@ -187,6 +203,8 @@ Measured park access before and after Yongsan Children's Garden opened, from its
 <a href="https://github.com/yubee925/wonju-settlement-study"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/wonju.jpg" alt="Wonju New Town Settlement" width="100%"></a>
 
 Compared Wonju's innovation city and enterprise city by household type, with travel times on **112 routes** and a regression on 25 districts. *(Capstone Design 1)*
+
+<sub><code>Python · statsmodels OLS · OSRM routing</code></sub>
 
 <sub>Preview: population pyramids against all of Wonju (dotted line).</sub>
 
