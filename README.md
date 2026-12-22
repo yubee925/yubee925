@@ -124,6 +124,8 @@ Predicted average travel speed for Jeju road links from road attributes and time
 
 A deployed web service for Gwangjin-gu, Seoul. It converts deposits into monthly cost using actual rent transaction data, matches users with 12 youth housing policies, and recommends homes with the lowest real cost after subsidies. Built with Next.js, TypeScript, Leaflet, and the Claude API, with unit and end-to-end tests. *(Sungkyunkwan University HUSS community program, Sep–Oct 2026)*
 
+<a href="https://jipguhaejo.vercel.app"><img src="https://raw.githubusercontent.com/yubee925/jipguhaejo/main/docs/images/compare.jpg" alt="Jipguhaejo neighborhood comparison screen" width="100%"></a>
+
 [Visit the service](https://jipguhaejo.vercel.app) · [Repository](https://github.com/yubee925/jipguhaejo)
 
 </td>
