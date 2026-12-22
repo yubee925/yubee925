@@ -19,8 +19,8 @@
 
 | 기간 | 활동 |
 |---|---|
-| 2026.6–7 | **㈜양지 도시건축연구소 현장실습** — 사천시 농촌공간 재구조화 계획 주민 설문 967부를 14개 읍·면·동별로 코딩·집계하고 QGIS로 마을 단위 지도 작성 · [자세히 보기](https://github.com/yubee925/yangji-field-internship)<br><sub>Field internship at Yangji, an urban planning firm — Sacheon rural resident survey</sub> |
-| 2025.7–8 | **서울시 청년 시정 서포터즈** (교통실 버스정책과) — 노원구·중랑구 가로변 버스정류소 277곳 점검 · [자세히 보기](https://github.com/yubee925/seoul-youth-city-supporters)<br><sub>Seoul Youth City Supporters — bus stop inspection in Nowon and Jungnang</sub> |
+| 2026.6‑7 | **㈜양지 도시건축연구소 현장실습** — 사천시 농촌공간 재구조화 계획 주민 설문 967부를 14개 읍·면·동별로 코딩·집계하고 QGIS로 마을 단위 지도 작성 · [자세히 보기](https://github.com/yubee925/yangji-field-internship)<br><sub>Field internship at Yangji, an urban planning firm — Sacheon rural resident survey</sub> |
+| 2025.7‑8 | **서울시 청년 시정 서포터즈** (교통실 버스정책과) — 노원구·중랑구 가로변 버스정류소 277곳 점검 · [자세히 보기](https://github.com/yubee925/seoul-youth-city-supporters)<br><sub>Seoul Youth City Supporters — bus stop inspection in Nowon and Jungnang</sub> |
 
 ## 소개 · About Me
 
