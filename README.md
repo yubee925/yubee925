@@ -68,147 +68,165 @@
 ## 대표 작업 · Selected Work
 
 카드마다 프로젝트의 실제 결과물이 들어 있어요. 링크를 누르면 전체 분석을 볼 수 있어요.
-<br><sub>Each card shows a real output from the project. Click a link to see the full analysis.</sub>
+
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 🏠 Jipguhaejo: Real Housing Cost
+### 🏠 집구해조: 청년 실질 주거비 진단
 
-<a href="https://jipguhaejo.vercel.app"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/jipguhaejo.jpg" alt="Jipguhaejo: Real Housing Cost" width="100%"></a>
+<sub>Jipguhaejo: Real Housing Cost</sub>
 
-A deployed service for Gwangjin-gu that turns deposits into monthly cost, matches **12 youth housing policies** and recommends homes with the lowest real cost after subsidies. *(SKKU HUSS program, 2026)*
+<a href="https://jipguhaejo.vercel.app"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/jipguhaejo.jpg" alt="집구해조: 청년 실질 주거비 진단" width="100%"></a>
+
+광진구 월세 실거래로 보증금을 월 비용으로 환산하고, **청년 주거정책 12개**를 매칭해 지원금을 뺀 실질 주거비가 가장 낮은 집을 추천하는 웹 서비스예요. 실제로 배포했어요. *(성균관대 HUSS 커뮤니티 프로그램, 2026)*
 
 <sub><code>Next.js · TypeScript · Leaflet · Claude API · Vitest · Playwright</code></sub>
 
-<sub>Preview: real monthly housing cost by neighborhood.</sub>
+<sub>미리보기: 동네별 실질 월 주거비 비교 화면</sub>
 
-[Visit the service](https://jipguhaejo.vercel.app) · [Repository](https://github.com/yubee925/jipguhaejo)
+[서비스 바로가기](https://jipguhaejo.vercel.app) · [저장소](https://github.com/yubee925/jipguhaejo)
 
 </td>
 <td width="33%" valign="top">
 
-### 🏙️ Seongdong Gentrification Early Warning
+### 🏙️ 성동구 젠트리피케이션 조기경보 대시보드
 
-<a href="https://vercel-lac-eight-98.vercel.app/dashboard/index_llm_recommend.html"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/seongdong.jpg" alt="Seongdong Gentrification Early Warning" width="100%"></a>
+<sub>Seongdong Gentrification Early Warning</sub>
 
-Scored gentrification risk for **17 neighborhoods** and every 100 m grid cell from population, consumption, business turnover and pop-up store data. An AI agent explains the risk. *(Capstone, team of 3)*
+<a href="https://vercel-lac-eight-98.vercel.app/dashboard/index_llm_recommend.html"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/seongdong.jpg" alt="성동구 젠트리피케이션 조기경보 대시보드" width="100%"></a>
+
+인구, 소비, 업종 교체, 팝업스토어 데이터로 **17개 행정동**과 100m 격자의 젠트리피케이션 위험도를 계산했어요. AI가 위험한 이유와 대응 정책을 설명해 줘요. *(캡스톤디자인2, 3인 팀플)*
 
 <sub><code>Python · JavaScript · 100 m grid · Gemini API · Vercel</code></sub>
 
-<sub>Preview: risk tiers by neighborhood, compared within Seongdong-gu.</sub>
+<sub>미리보기: 행정동별 위험 등급 (성동구 안에서 비교)</sub>
 
-[Live dashboard](https://vercel-lac-eight-98.vercel.app/dashboard/index_llm_recommend.html) · [Repository](https://github.com/yubee925/Capstone-Design-2)
+[대시보드 바로가기](https://vercel-lac-eight-98.vercel.app/dashboard/index_llm_recommend.html) · [저장소](https://github.com/yubee925/Capstone-Design-2)
 
 </td>
 <td width="33%" valign="top">
 
-### 🚕 Seongnam Taxi Dispatch Simulation
+### 🚕 성남시 택시 배차 시뮬레이션
 
-<a href="https://github.com/yubee925/seongnam-taxi-dispatch-simulation"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/taxi-dispatch.jpg" alt="Seongnam Taxi Dispatch Simulation" width="100%"></a>
+<sub>Seongnam Taxi Dispatch Simulation</sub>
 
-Simulated morning dispatch on Seongnam's road network with 3,340 real calls. Result: **about 350 taxis**, with an average wait of about 5 minutes.
+<a href="https://github.com/yubee925/seongnam-taxi-dispatch-simulation"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/taxi-dispatch.jpg" alt="성남시 택시 배차 시뮬레이션" width="100%"></a>
+
+실제 호출 3,340건으로 성남시 도로망 위 오전 배차를 시뮬레이션했어요. 결과: **택시 약 350대**일 때 평균 대기 약 5분이에요.
 
 <sub><code>Python · OSMnx · GeoPandas · SciPy · discrete-time simulation</code></sub>
 
-<sub>Preview: service rate and waiting time by fleet size (5 runs, 25 km/h).</sub>
+<sub>미리보기: 택시 대수별 호출 처리율과 대기시간 (5회 평균, 시속 25km 고정)</sub>
 
-[Repository](https://github.com/yubee925/seongnam-taxi-dispatch-simulation) · [Matching demo](https://yubee925.github.io/seongnam-taxi-dispatch-simulation)
+[저장소](https://github.com/yubee925/seongnam-taxi-dispatch-simulation) · [매칭 데모](https://yubee925.github.io/seongnam-taxi-dispatch-simulation)
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-### 🛣️ Jeju Road Speed Prediction
+### 🛣️ 제주 도로 통행속도 예측
 
-<a href="https://github.com/yubee925/jeju-road-speed-prediction"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/jeju-speed.jpg" alt="Jeju Road Speed Prediction" width="100%"></a>
+<sub>Jeju Road Speed Prediction</sub>
 
-Predicted travel speed for Jeju road links from 4.7 million rows. LightGBM reached an MAE of **3.51 km/h**, about 74% lower error than the overall mean.
+<a href="https://github.com/yubee925/jeju-road-speed-prediction"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/jeju-speed.jpg" alt="제주 도로 통행속도 예측" width="100%"></a>
+
+470만 건의 데이터로 제주 도로 구간별 통행속도를 예측했어요. LightGBM의 평균 오차는 **3.51km/h**로, 전체 평균으로 찍을 때보다 오차가 약 74% 줄었어요.
 
 <sub><code>Python · pandas · LightGBM · time-based validation</code></sub>
 
-<sub>Preview: average speed by day and hour, and actual vs. predicted speed on one road link (July 2022).</sub>
+<sub>미리보기: 요일·시간대별 평균속도, 한 구간의 실제 vs 예측 속도 (2022년 7월)</sub>
 
-[Repository](https://github.com/yubee925/jeju-road-speed-prediction)
+[저장소](https://github.com/yubee925/jeju-road-speed-prediction)
 
 </td>
 <td width="33%" valign="top">
 
-### 🔄 Seoul OD Mobility Flows
+### 🔄 서울 행정동 간 이동(OD) 흐름
 
-<a href="https://github.com/yubee925/od-flow-visualization"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/od-flows.jpg" alt="Seoul OD Mobility Flows" width="100%"></a>
+<sub>Seoul OD Mobility Flows</sub>
 
-Processed about 11.6 million mobility records into neighborhood-to-neighborhood flows and compared 2024 with 2025. Trips within Seoul grew **10.3%**.
+<a href="https://github.com/yubee925/od-flow-visualization"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/od-flows.jpg" alt="서울 행정동 간 이동(OD) 흐름" width="100%"></a>
+
+이동 기록 약 1,160만 건을 행정동 간 흐름으로 가공해 2024년과 2025년을 비교했어요. 서울 안 이동은 **10.3%** 늘었어요.
 
 <sub><code>Python · pandas · GeoPandas · Parquet · Flowmap.city</code></sub>
 
-<sub>Preview: arrivals by neighborhood on March 20, 2025.</sub>
+<sub>미리보기: 2025년 3월 20일 행정동별 도착 통행량</sub>
 
-[Repository](https://github.com/yubee925/od-flow-visualization) · [Flowmap](https://app.flowmap.city/public/5e571c67-0909-4176-9076-eb156aece67b)
+[저장소](https://github.com/yubee925/od-flow-visualization) · [Flowmap](https://app.flowmap.city/public/5e571c67-0909-4176-9076-eb156aece67b)
 
 </td>
 <td width="33%" valign="top">
 
-### 🚖 Seoul Taxi Pickup & Drop-off Patterns
+### 🚖 서울 택시 승하차 패턴
 
-<a href="https://github.com/yubee925/seoul-taxi-pattern-analysis"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/taxi-pattern.jpg" alt="Seoul Taxi Pickup & Drop-off Patterns" width="100%"></a>
+<sub>Seoul Taxi Pickup & Drop-off Patterns</sub>
 
-Aggregated about **600,000 taxi trips** on an H3 hexagon grid. On Sunday mornings, taxis gather at airports and terminals.
+<a href="https://github.com/yubee925/seoul-taxi-pattern-analysis"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/taxi-pattern.jpg" alt="서울 택시 승하차 패턴" width="100%"></a>
+
+택시 운행 기록 **약 60만 건**을 H3 육각 격자로 집계했어요. 일요일 오전에는 공항과 터미널로 택시가 몰려요.
 
 <sub><code>Python · H3 · GeoPandas · Folium</code></sub>
 
-<sub>Preview: pick-ups and drop-offs in the morning and evening peaks.</sub>
+<sub>미리보기: 오전·오후 첨두시간 승차와 하차</sub>
 
-[Repository](https://github.com/yubee925/seoul-taxi-pattern-analysis)
+[저장소](https://github.com/yubee925/seoul-taxi-pattern-analysis)
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-### 🗺️ Seongnam Road Network Analysis
+### 🗺️ 성남시 도로망 분석
 
-<a href="https://github.com/yubee925/seongnam-road-network"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/road-network.jpg" alt="Seongnam Road Network Analysis" width="100%"></a>
+<sub>Seongnam Road Network Analysis</sub>
 
-Shortest paths, 5/10/15-minute isochrones and betweenness centrality on OpenStreetMap. **Seongnam-daero** is the key corridor.
+<a href="https://github.com/yubee925/seongnam-road-network"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/road-network.jpg" alt="성남시 도로망 분석" width="100%"></a>
+
+OpenStreetMap 도로망으로 최단경로, 5·10·15분 도달권, 매개 중심성을 분석했어요. 핵심 축은 **성남대로**예요.
 
 <sub><code>Python · OSMnx · NetworkX · Folium</code></sub>
 
-<sub>Preview: top 5% roads by betweenness centrality.</sub>
+<sub>미리보기: 매개 중심성 상위 5% 도로</sub>
 
-[Repository](https://github.com/yubee925/seongnam-road-network)
+[저장소](https://github.com/yubee925/seongnam-road-network)
 
 </td>
 <td width="33%" valign="top">
 
-### 🌳 Yongsan Park Access
+### 🌳 용산구 공원 접근성 진단
 
-<a href="https://github.com/yubee925/yongsan-park-access"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/yongsan-park.jpg" alt="Yongsan Park Access" width="100%"></a>
+<sub>Yongsan Park Access</sub>
 
-Measured park access before and after Yongsan Children's Garden opened, from its real gates. Measuring from the wall overstates the gain by **about 26%**.
+<a href="https://github.com/yubee925/yongsan-park-access"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/yongsan-park.jpg" alt="용산구 공원 접근성 진단" width="100%"></a>
+
+용산어린이정원 개방 전후의 공원 접근성을 실제 출입구 기준으로 다시 쟀어요. 담장 기준으로 재면 개선 효과가 **약 26%** 부풀려져요.
 
 <sub><code>Python · GeoPandas · OpenStreetMap</code></sub>
 
-<sub>Preview: park area per person and 500 m access by neighborhood.</sub>
+<sub>미리보기: 행정동별 1인당 공원 면적과 500m 접근성</sub>
 
-[Repository](https://github.com/yubee925/yongsan-park-access)
+[저장소](https://github.com/yubee925/yongsan-park-access)
 
 </td>
 <td width="33%" valign="top">
 
-### 🏘️ Wonju New Town Settlement
+### 🏘️ 원주 혁신도시 vs 기업도시 정착 비교
 
-<a href="https://github.com/yubee925/wonju-settlement-study"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/wonju.jpg" alt="Wonju New Town Settlement" width="100%"></a>
+<sub>Wonju New Town Settlement</sub>
 
-Compared Wonju's innovation city and enterprise city by household type, with travel times on **112 routes** and a regression on 25 districts. *(Capstone Design 1)*
+<a href="https://github.com/yubee925/wonju-settlement-study"><img src="https://raw.githubusercontent.com/yubee925/yubee925/main/assets/cards/wonju.jpg" alt="원주 혁신도시 vs 기업도시 정착 비교" width="100%"></a>
+
+원주 혁신도시와 기업도시를 가구 유형으로 비교하고, **112개 경로** 통행시간과 25개 읍면동 회귀분석으로 정착 수준을 봤어요. *(캡스톤디자인1)*
 
 <sub><code>Python · statsmodels OLS · OSRM routing</code></sub>
 
-<sub>Preview: population pyramids against all of Wonju (dotted line).</sub>
+<sub>미리보기: 원주시 전체(점선)와 비교한 인구 피라미드</sub>
 
-[Repository](https://github.com/yubee925/wonju-settlement-study)
+[저장소](https://github.com/yubee925/wonju-settlement-study)
 
 </td>
 </tr>
@@ -218,7 +236,7 @@ Compared Wonju's innovation city and enterprise city by household type, with tra
 
 코딩이 아닌 계획·설계 과목의 보고서와 발표예요. 팀플은 표시해 두었어요.
 
-| Semester · Course | Project |
+| 학기 · 과목 | 프로젝트 |
 |---|---|
 | 2026-2 캡스톤디자인1 | [원주 혁신도시 vs 기업도시 정착 수준 비교](https://github.com/yubee925/wonju-settlement-study) |
 | 2026-2 도시빅데이터분석 | [용산구 행정동별 공원 접근성 진단](https://github.com/yubee925/yongsan-park-access) |
@@ -242,14 +260,14 @@ Compared Wonju's innovation city and enterprise city by household type, with tra
 | 2025-1 도시사회통계학 | [노원구 아동 인구와 유치원 수 상관분석](https://github.com/yubee925/nowon-kindergarten-stats) |
 
 <details>
-<summary><b>More projects</b></summary>
+<summary><b>그 밖의 프로젝트 · More projects</b></summary>
 
 <br>
 
-| Project | What it shows |
+| 프로젝트 | 내용 |
 |---|---|
-| [Sobel Edge Detection Web Service](https://github.com/yubee925/edge_detection) | A Flask web service with a Sobel filter implemented from scratch in NumPy. |
-| [Capital Region Population Change](https://github.com/yubee925/pop-data-analysis) | An animated map of population change by city and district, 2008–2023. |
+| [Sobel 엣지 검출 웹서비스](https://github.com/yubee925/edge_detection) | NumPy로 Sobel 필터를 직접 구현한 Flask 웹서비스예요. |
+| [수도권 인구 변화](https://github.com/yubee925/pop-data-analysis) | 2008~2023년 수도권 시군구별 인구 변화를 지도로 그렸어요. |
 
 <p>
 <img src="https://raw.githubusercontent.com/yubee925/edge_detection/main/image/demo.png" width="49%">
@@ -282,19 +300,20 @@ I study urban planning and transportation together, so each interest below sits 
 
 </details>
 
-## Methods & Tools
+## 도구 · Methods & Tools
 
-| Area | Tools |
+| 분야 | 도구 |
 |---|---|
-| Programming | Python, TypeScript / JavaScript, HTML/CSS |
-| Data analysis & ML | pandas, NumPy, scikit-learn, LightGBM |
-| Spatial analysis & mapping | GeoPandas, OSMnx, NetworkX, H3, Folium, Plotly, Leaflet, Flowmap.city |
-| Optimization & simulation | OR-Tools, SciPy, custom discrete-time simulation |
-| Web & deployment | Next.js, React, Flask, Node.js, Vercel, Render |
-| Workflow | Git/GitHub, Jupyter, Obsidian, Claude (AI-assisted development and automation) |
+| 프로그래밍 | Python, TypeScript / JavaScript, HTML/CSS |
+| 데이터 분석·머신러닝 | pandas, NumPy, scikit-learn, LightGBM |
+| 공간분석·지도 | GeoPandas, OSMnx, NetworkX, H3, QGIS, Folium, Plotly, Leaflet, Flowmap.city |
+| 최적화·시뮬레이션 | OR-Tools, SciPy, 이산시간 시뮬레이션 직접 구현, PTV VISSIM |
+| 웹·배포 | Next.js, React, Flask, Node.js, Vercel, Render |
+| 현장조사·문서 | Excel, Google Forms |
+| 작업 환경 | Git/GitHub, Jupyter, Obsidian, Claude (AI 활용 개발·자동화) |
 
-I care about results that can be trusted: checking assumptions, validating on time-based splits, and stating clearly what a map or number shows and where its limits are.
+믿을 수 있는 결과를 중요하게 생각해요. 가정을 확인하고, 시간 순서로 검증하고, 지도나 숫자가 무엇을 보여 주는지와 어디까지가 한계인지를 분명히 적어요.
 
 ---
 
-[Explore my repositories](https://github.com/yubee925?tab=repositories)
+[저장소 전체 보기](https://github.com/yubee925?tab=repositories)
