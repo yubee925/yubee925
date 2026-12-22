@@ -1,8 +1,10 @@
-# Hi, I'm Yu Byunguk (유병욱)
+# 유병욱 (Yu Byunguk)
 
-**City and Transport | Reading land use and movement on the same map**
+**도시와 교통 | 땅의 쓰임과 사람의 이동을 한 지도에서 읽어요**
 
-I see planning and transportation as one subject. Where homes, parks and offices go decides how people move, and a single bus route or station changes where people choose to live. I study the two together, with data, maps and simulations.
+도시계획과 교통을 하나의 주제로 봐요. 집·공원·일터가 어디에 들어서느냐가 사람들의 이동을 정하고, 버스 노선이나 역 하나가 사람들이 사는 곳을 바꾸니까요. 데이터, 지도, 시뮬레이션으로 도시와 교통을 같이 공부해요.
+
+<sub>City and Transport | Reading land use and movement on the same map. I study urban planning and transportation together, with data, maps and simulations.</sub>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=pandas&logoColor=white)
@@ -13,29 +15,14 @@ I see planning and transportation as one subject. Where homes, parks and offices
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## About Me
+## 경력 · Experience
 
-**Where I study.** I'm an undergraduate in **Smart City & Urban Planning at Gachon University** (2025–). The program puts urban planning and data in the same classroom, which suits the way I think: every project I do asks two questions at once — *what is in this place?* and *can people actually get there?*
+| 기간 | 활동 |
+|---|---|
+| 2026.6–7 | **㈜양지 도시건축연구소 현장실습** — 사천시 농촌공간 재구조화 계획 주민 설문 967부를 14개 읍·면·동별로 코딩·집계하고 QGIS로 마을 단위 지도 작성 · [자세히 보기](https://github.com/yubee925/yangji-field-internship)<br><sub>Field internship at Yangji, an urban planning firm — Sacheon rural resident survey</sub> |
+| 2025.7–8 | **서울시 청년 시정 서포터즈** (교통실 버스정책과) — 노원구·중랑구 가로변 버스정류소 277곳 점검 · [자세히 보기](https://github.com/yubee925/seoul-youth-city-supporters)<br><sub>Seoul Youth City Supporters — bus stop inspection in Nowon and Jungnang</sub> |
 
-**City and transport, together.** I keep overlaying two maps: one of land use — what is where — and one of movement — how people and vehicles travel. To me they are one map seen from two sides, and most urban problems show up where the two stop lining up. In my Capstone Design 1 study of Wonju's innovation and enterprise cities, I judged "settlement" by access as well as population: for each apartment complex I measured travel time to the KTX station, city hall and general hospital, and counted bus routes. People moved to newly supplied outskirts rather than the better-connected old town, while services lagged behind the population — the same story my essay on Korea's 3rd-generation new towns tells, where apartments arrived before rail and residents fell back on express buses. At the neighbourhood scale I measure access on the real walking network rather than as the crow flies: re-mapping Seoul's 15-minute city, or showing that at Yongsan Children's Garden the walk to a gate in the wall matters more than the park's size. And when I start from movement data, the land use comes back into view — taxi dispatch simulated on Seongnam's roads, Seoul taxi pick-ups and drop-offs, and origin–destination flows between districts all trace where homes, offices and terminals sit, while my speed limit 5030 presentation argued that speed should follow the character of a place, from downtown to school zone.
-
-**On the ground, too.** In summer 2025 I worked as a Seoul Youth City Supporter in the Bus Policy Division of Seoul's Transportation Office, inspecting 277 roadside bus stops in Nowon and Jungnang one by one — shelter structures, broken benches and glass, route maps, bus information terminals and the street furniture around them. It taught me that a single stop dot on a map is really a small space shared by many facilities and many managers. In summer 2026 I did a field internship at Yangji, an urban planning firm, where I coded and tallied 967 resident surveys for Sacheon's rural space restructuring plan across 14 districts and mapped the results village by village in QGIS. I learned how the rural space restructuring program works, and also saw that residents ask less about the program itself than about the long-awaited local projects they have wanted for years.
-
-**Tools.** Spatial analysis (GeoPandas, OSMnx, H3, QGIS), machine learning (LightGBM, an MLP that forecasts hourly power-meter data), optimization (OR-Tools, harmony search), field surveys and data entry (Excel, Google Forms — from the bus stop inspection and the Yangji internship), and AI-assisted tools built with Claude.
-
-**How I work.**
-
-- **I start from things I can see.** The campus shuttle line I stand in, the speed limit I drive under, the intersection near a busy academy street, the new town next door — most of my questions began as everyday inconveniences.
-- **I take it all the way.** An analysis becomes a map, a simulation, a dashboard or a deployed service. With my capstone team I built an AI-assisted dashboard that flags early signs of gentrification at a 100 m grid; through Sungkyunkwan University's **HUSS community program** I built and deployed **Jipguhaejo**, which shows young people their *real* housing cost after subsidies.
-- **I write down the limits too.** I validate on time-based splits, write down when a field survey was replaced by Street View, and separate my own design review from real user testing. A clear limit is more useful than an inflated result.
-- **I like systems that keep running.** I set up an AI pipeline that collects the news every morning, extracts keywords with Korean NLP and files a note into my Obsidian knowledge base — a small daily habit of staying curious.
-
-**Where I'm heading.** I want to work where **Urban planning and Transport planning are decided together**: placing the next housing complex, park or bus route as one plan, and checking afterwards whether people can really reach what they need.
-
-<details>
-<summary>🇰🇷 한글 소개 보기</summary>
-
-<br>
+## 소개 · About Me
 
 저는 **가천대학교 스마트시티학과·도시계획학 전공**(2025–)에서 공부하고 있어요. 도시계획·교통과 데이터를 함께 배우는 전공인데, 제 생각하는 방식과 잘 맞아요. 저는 과제를 할 때마다 두 질문을 같이 던져요. "이 동네에는 무엇이 있는가?" 그리고 "사람들은 그곳까지 실제로 갈 수 있는가?"
 
@@ -54,11 +41,34 @@ I see planning and transportation as one subject. Where homes, parks and offices
 
 **앞으로는** **도시와 교통을 같이 연구하는** 일을 하고 싶어요. 다음 주거단지, 공원, 버스 노선을 하나의 계획으로 놓고, 그 뒤에 사람들이 필요한 곳까지 정말 갈 수 있게 됐는지까지 확인하는 일이에요.
 
+<details>
+<summary>🇺🇸 English version</summary>
+
+<br>
+
+**Where I study.** I'm an undergraduate in **Smart City & Urban Planning at Gachon University** (2025–). The program puts urban planning and data in the same classroom, which suits the way I think: every project I do asks two questions at once — *what is in this place?* and *can people actually get there?*
+
+**City and transport, together.** I keep overlaying two maps: one of land use — what is where — and one of movement — how people and vehicles travel. To me they are one map seen from two sides, and most urban problems show up where the two stop lining up. In my Capstone Design 1 study of Wonju's innovation and enterprise cities, I judged "settlement" by access as well as population: for each apartment complex I measured travel time to the KTX station, city hall and general hospital, and counted bus routes. People moved to newly supplied outskirts rather than the better-connected old town, while services lagged behind the population — the same story my essay on Korea's 3rd-generation new towns tells, where apartments arrived before rail and residents fell back on express buses. At the neighbourhood scale I measure access on the real walking network rather than as the crow flies: re-mapping Seoul's 15-minute city, or showing that at Yongsan Children's Garden the walk to a gate in the wall matters more than the park's size. And when I start from movement data, the land use comes back into view — taxi dispatch simulated on Seongnam's roads, Seoul taxi pick-ups and drop-offs, and origin–destination flows between districts all trace where homes, offices and terminals sit, while my speed limit 5030 presentation argued that speed should follow the character of a place, from downtown to school zone.
+
+**On the ground, too.** In summer 2025 I worked as a Seoul Youth City Supporter in the Bus Policy Division of Seoul's Transportation Office, inspecting 277 roadside bus stops in Nowon and Jungnang one by one — shelter structures, broken benches and glass, route maps, bus information terminals and the street furniture around them. It taught me that a single stop dot on a map is really a small space shared by many facilities and many managers. In summer 2026 I did a field internship at Yangji, an urban planning firm, where I coded and tallied 967 resident surveys for Sacheon's rural space restructuring plan across 14 districts and mapped the results village by village in QGIS. I learned how the rural space restructuring program works, and also saw that residents ask less about the program itself than about the long-awaited local projects they have wanted for years.
+
+**Tools.** Spatial analysis (GeoPandas, OSMnx, H3, QGIS), machine learning (LightGBM, an MLP that forecasts hourly power-meter data), optimization (OR-Tools, harmony search), field surveys and data entry (Excel, Google Forms — from the bus stop inspection and the Yangji internship), and AI-assisted tools built with Claude.
+
+**How I work.**
+
+- **I start from things I can see.** The campus shuttle line I stand in, the speed limit I drive under, the intersection near a busy academy street, the new town next door — most of my questions began as everyday inconveniences.
+- **I take it all the way.** An analysis becomes a map, a simulation, a dashboard or a deployed service. With my capstone team I built an AI-assisted dashboard that flags early signs of gentrification at a 100 m grid; through Sungkyunkwan University's **HUSS community program** I built and deployed **Jipguhaejo**, which shows young people their *real* housing cost after subsidies.
+- **I write down the limits too.** I validate on time-based splits, write down when a field survey was replaced by Street View, and separate my own design review from real user testing. A clear limit is more useful than an inflated result.
+- **I like systems that keep running.** I set up an AI pipeline that collects the news every morning, extracts keywords with Korean NLP and files a note into my Obsidian knowledge base — a small daily habit of staying curious.
+
+**Where I'm heading.** I want to work where **Urban planning and Transport planning are decided together**: placing the next housing complex, park or bus route as one plan, and checking afterwards whether people can really reach what they need.
+
 </details>
 
-## Selected Work
+## 대표 작업 · Selected Work
 
-Each card shows a real output from the project. Click a link to see the full analysis.
+카드마다 프로젝트의 실제 결과물이 들어 있어요. 링크를 누르면 전체 분석을 볼 수 있어요.
+<br><sub>Each card shows a real output from the project. Click a link to see the full analysis.</sub>
 
 <table>
 <tr>
@@ -186,26 +196,9 @@ Compared Wonju's innovation city and enterprise city by household type, with tra
 </tr>
 </table>
 
-<details>
-<summary><b>More projects</b></summary>
+## 수업 보고서·발표 · Reports & Presentations
 
-<br>
-
-| Project | What it shows |
-|---|---|
-| [Sobel Edge Detection Web Service](https://github.com/yubee925/edge_detection) | A Flask web service with a Sobel filter implemented from scratch in NumPy. |
-| [Capital Region Population Change](https://github.com/yubee925/pop-data-analysis) | An animated map of population change by city and district, 2008–2023. |
-
-<p>
-<img src="https://raw.githubusercontent.com/yubee925/edge_detection/main/image/demo.png" width="49%">
-</p>
-
-</details>
-
-<details>
-<summary><b>Reports & presentations (non-coding coursework)</b></summary>
-
-<br>
+코딩이 아닌 계획·설계 과목의 보고서와 발표예요. 팀플은 표시해 두었어요.
 
 | Semester · Course | Project |
 |---|---|
@@ -230,30 +223,23 @@ Compared Wonju's innovation city and enterprise city by household type, with tra
 | 2025-1 스마트시티의 이론과 실제 | [브라질 꾸리치바·자이메 레르네르 발표](https://github.com/yubee925/curitiba-jaime-lerner) |
 | 2025-1 도시사회통계학 | [노원구 아동 인구와 유치원 수 상관분석](https://github.com/yubee925/nowon-kindergarten-stats) |
 
-</details>
-
-
-## Experience
-
-| Period | Activity |
-|---|---|
-| 2026.6–7 | [Field Internship at Yangji — Sacheon rural resident survey](https://github.com/yubee925/yangji-field-internship) · ㈜양지 도시건축연구소 현장실습 (967 surveys coded, 14 districts, QGIS mapping) |
-| 2025.7–8 | [Seoul Youth City Supporters — Seoul city bus stop inspection](https://github.com/yubee925/seoul-youth-city-supporters) · 서울시 청년 시정 서포터즈, 교통실 버스정책과 (277 stops in Nowon·Jungnang) |
-
-## Areas of Interest
-
-I study urban planning and transportation together, so each interest below sits on both sides at once.
-
-- **Land use & travel demand:** how the mix of homes, offices and terminals shapes where trips start and end, read from OD flows and taxi pick-ups and drop-offs.
-- **Accessibility on the real network:** whether people can reach parks, hospitals, stations and daily services measured along actual walking and road networks.
-- **New towns & housing with transport:** whether new housing arrives with the bus and rail it needs, and how settlement changes when transport lags behind.
-- **Street design & operations:** speed limits, intersections and dispatch that fit the character of a place, tested with simulation.
-- **Maps, dashboards & services:** turning that analysis into maps, dashboards and deployed services that planners and residents can use.
-
 <details>
-<summary>🇰🇷 한글 소개 보기</summary>
+<summary><b>More projects</b></summary>
 
 <br>
+
+| Project | What it shows |
+|---|---|
+| [Sobel Edge Detection Web Service](https://github.com/yubee925/edge_detection) | A Flask web service with a Sobel filter implemented from scratch in NumPy. |
+| [Capital Region Population Change](https://github.com/yubee925/pop-data-analysis) | An animated map of population change by city and district, 2008–2023. |
+
+<p>
+<img src="https://raw.githubusercontent.com/yubee925/edge_detection/main/image/demo.png" width="49%">
+</p>
+
+</details>
+
+## 관심 분야 · Areas of Interest
 
 도시계획과 교통을 같이 배우기 때문에, 아래 관심사는 모두 두 분야에 걸쳐 있어요.
 
@@ -262,6 +248,19 @@ I study urban planning and transportation together, so each interest below sits 
 - **교통과 함께 가는 신도시·주거:** 새 주택이 필요한 버스와 철도와 함께 들어오는지, 교통이 늦게 올 때 정착이 어떻게 달라지는지 봐요.
 - **가로 설계와 운영:** 속도 제한, 교차로, 배차를 공간의 성격에 맞게 정하고 시뮬레이션으로 확인해요.
 - **지도·대시보드·서비스:** 분석 결과를 계획가와 주민이 쓸 수 있는 지도, 대시보드, 배포된 서비스로 만들어요.
+
+<details>
+<summary>🇺🇸 English version</summary>
+
+<br>
+
+I study urban planning and transportation together, so each interest below sits on both sides at once.
+
+- **Land use & travel demand:** how the mix of homes, offices and terminals shapes where trips start and end, read from OD flows and taxi pick-ups and drop-offs.
+- **Accessibility on the real network:** whether people can reach parks, hospitals, stations and daily services measured along actual walking and road networks.
+- **New towns & housing with transport:** whether new housing arrives with the bus and rail it needs, and how settlement changes when transport lags behind.
+- **Street design & operations:** speed limits, intersections and dispatch that fit the character of a place, tested with simulation.
+- **Maps, dashboards & services:** turning that analysis into maps, dashboards and deployed services that planners and residents can use.
 
 </details>
 
