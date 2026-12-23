@@ -6,6 +6,8 @@
 
 <sub>City and Transport | Reading land use and movement on the same map. I study urban planning and transportation together, with data, maps and simulations.</sub>
 
+📫 **연락처** · [yubee925@gachon.ac.kr](mailto:yubee925@gachon.ac.kr)
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=pandas&logoColor=white)
 ![OSMnx](https://img.shields.io/badge/OSMnx-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
